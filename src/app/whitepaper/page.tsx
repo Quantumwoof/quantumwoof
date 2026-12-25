@@ -78,58 +78,38 @@ export default function WhitePaperPage() {
       <Divider />
 
       {/* 01 */}
-      <section className="relative space-y-1.5 px-5 py-5 sm:px-8">
+      <section className="relative space-y-2 px-5 py-5 sm:px-8">
         <SectionLabel tone="gold">01 · Superposition of the Good Times</SectionLabel>
-        <h2 className="text-lg font-semibold tracking-tight text-white">
-          When a coin was a joke everyone was in on
-        </h2>
         <p className="text-sm leading-relaxed text-slate">
-          There was a time when meme coins actually meant something fun. Dogecoin launched on
-          December 6, 2013, created by Billy Markus and Jackson Palmer as a lighthearted joke
-          about a Shiba Inu meme — and the joke grew into a global tipping community that sent
-          coins to strangers just to say thanks. Shiba Inu followed in August 2020, introduced
-          itself with a “WoofPaper” instead of a corporate deck, and rode a massive,
-          community-driven run.
+          Dogecoin launched on December 6, 2013, when Billy Markus spent about three hours on a
+          find-and-replace — Ctrl+F “Bitcoin,” swap in “Dogecoin” — to parody the “serious”
+          clone coins. The joke accidentally became a movement.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          Neither one won with stiff whiteboards and buzzwords. They won with humor, belief, and
-          a crowd that genuinely loved showing up — and along the way, they turned the lives of
-          early believers around. For a while, crypto felt like a party the whole internet was
-          invited to.
+          Shiba Inu followed in August 2020 with a “WoofPaper” and turned pure internet humor
+          into life-changing numbers. A good joke and a real crowd beat a stiff pitch deck.
         </p>
       </section>
 
       <Divider />
 
       {/* 02 */}
-      <section className="relative space-y-1.5 px-5 py-5 sm:px-8">
-        <SectionLabel tone="blue">02 · Decoherence: How Quick Rugs Broke the Spell</SectionLabel>
-        <h2 className="text-lg font-semibold tracking-tight text-white">
-          The party got a little too efficient
-        </h2>
+      <section className="relative space-y-2 px-5 py-5 sm:px-8">
+        <SectionLabel tone="blue">02 · Decoherence</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Then the wave function collapsed. Too many launches traded community for overnight
-          extraction: copy-paste tokens spun up in minutes, pumped, and dumped before anyone
-          could even learn the mascot’s name. Zero care, zero craft, and zero inspiration to
-          build anything big.
-        </p>
-        <p className="text-sm leading-relaxed text-slate">
-          Fun while it lasted — for exactly one wallet.
+          Then the copycats showed up — overnight rugs with zero community, zero craft, and zero
+          ambition to build anything big. Fun while it lasted, for exactly one wallet.
         </p>
       </section>
 
       <Divider />
 
       {/* 03 */}
-      <section className="relative space-y-1.5 px-5 py-5 sm:px-8">
-        <SectionLabel tone="gold">03 · Everything Quantum (and the 1 &amp; 3 Symmetry)</SectionLabel>
-        <h2 className="text-lg font-semibold tracking-tight text-white">
-          Restoring the wave function, one wag at a time
-        </h2>
+      <section className="relative space-y-2 px-5 py-5 sm:px-8">
+        <SectionLabel tone="gold">03 · Everything Quantum</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Quantumwoof exists to restore the wave function: to bring back the good times by
-          building the world, the humor, and the pack with Hosky first — before a single trade
-          ever happens.
+          Quantumwoof is here to flip the script with <strong className="font-semibold text-white">Hosky</strong> —
+          building a real pack and a real world before a single chart exists.
         </p>
         <blockquote className="relative my-3 overflow-hidden rounded-r-xl bg-gradient-to-r from-white/[0.035] to-transparent py-2.5 pl-4 pr-3 text-sm italic leading-relaxed text-slate-200">
           <span
@@ -140,14 +120,9 @@ export default function WhitePaperPage() {
           maybe the universe really wanted another good dog run.
         </blockquote>
         <p className="text-sm leading-relaxed text-slate">
-          Quantumwoof was created on August 31, sharing its birth month with Shiba Inu. And here
-          is the most quantum part of all: Quantumwoof has never traded on the elliptic curve.
-          It is still in pure superposition — minted and waiting, both “not yet” and “someday,”
-          until the community is real.
-        </p>
-        <p className="text-sm leading-relaxed text-slate">
-          Everything quantum: curiosity, observation, and patience before price action. First
-          you watch the sky, then you measure it.
+          Created on August 31, sharing Shiba Inu’s birth month, Quantumwoof has never traded on
+          the elliptic curve — pure mathematics meets pure superposition: minted, unmeasured,
+          and waiting for the community to collapse the wave function. Everything quantum.
         </p>
       </section>
 
@@ -156,16 +131,12 @@ export default function WhitePaperPage() {
       {/* 04 */}
       <section className="relative px-5 py-5 sm:px-8">
         <SectionLabel tone="blue">04 · Why Cardano &amp; Token Snapshot</SectionLabel>
-        <h2 className="mt-1.5 text-lg font-semibold tracking-tight text-white">
-          A steady orbit for a patient dog
-        </h2>
-        <p className="mt-1.5 text-sm leading-relaxed text-slate">
-          A coin that plans to wait deserves a chain that doesn’t wobble. Cardano has had zero
-          full-network downtime since 2017, runs on Ouroboros, a peer-reviewed proof-of-stake
-          protocol, and uses the eUTXO model, where a transaction’s outcome is deterministic
-          before you send it. Its tokens are native ledger assets, so Quantumwoof is handled
-          directly by Cardano’s ledger rather than a custom token smart contract — the kind
-          that has been prone to approval-drain exploits elsewhere.
+        <p className="mt-2 text-sm leading-relaxed text-slate">
+          Built on <strong className="font-semibold text-white">Cardano</strong>: zero
+          full-network downtime since 2017, peer-reviewed Ouroboros proof-of-stake, and
+          deterministic eUTXO. As a native ledger asset, Quantumwoof lives directly on the
+          ledger — no custom token contract, and none of the approval-drain exploits those have
+          been prone to elsewhere.
         </p>
         <dl className="mt-3 divide-y divide-white/[0.06] border-y border-white/[0.06]">
           {snapshot.map((row) => (
