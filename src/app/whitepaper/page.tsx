@@ -14,7 +14,7 @@ const snapshot = [
   { label: "Network", value: "Cardano (native ledger asset)" },
   {
     label: "Trading status",
-    value: "Never traded on the elliptic curve — not live for trading yet",
+    value: "Waiting for the quantum era to be tradeable — still in quantum superposition",
   },
   { label: "Total supply", value: "~100 quadrillion Quantumwoof" },
   {
@@ -67,7 +67,7 @@ export default function WhitePaperPage() {
           <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             Quantumwoof
           </h1>
-          <p className="text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
+          <p className="text-balance text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
             Ushering the Woof Gang Into the Quantum Era.
           </p>
         </div>
@@ -82,28 +82,24 @@ export default function WhitePaperPage() {
 
       {/* 01 */}
       <section className="relative space-y-2.5 px-5 py-5 sm:px-8">
-        <SectionLabel tone="gold">01 · Standing on Three Shoulders</SectionLabel>
+        <SectionLabel tone="gold">01 · Three Dogs, One Lineage</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
           Every good dog has a lineage, and Quantumwoof’s runs through three coins that gave
           meme culture a soul.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          <strong className="font-semibold text-white">Dogecoin</strong> launched on December 6,
-          2013 with no white paper at all — just a three-hour parody of the “serious” clone
-          coins, a forum post, and a motto: <em>Do Only Good Everyday</em>. It proved a coin
-          could be funny on purpose and still be loved for it.
+          Dogecoin launched on December 6, 2013 with no white paper at all — just a three-hour
+          parody of the “serious” clone coins, a forum post, and a motto: <em>Do Only Good
+          Everyday</em>. It proved a coin could be funny on purpose and still be loved for it.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          <strong className="font-semibold text-white">Shiba Inu</strong> followed in August 2020
-          with its playful <strong className="font-semibold text-white">WoofPaper</strong>, an
-          experiment in spontaneous, gatekeeper-free community building that showed what a crowd
-          can create from scratch when nobody is standing at the door.
+          Shiba Inu followed in August 2020 with its playful WoofPaper, an experiment in
+          spontaneous, gatekeeper-free community building that showed what a crowd can create
+          from scratch when nobody is standing at the door.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          <strong className="font-semibold text-white">Hosky</strong> then brought that same
-          self-aware, zero-pretense dog-coin humor straight to{" "}
-          <strong className="font-semibold text-white">Cardano</strong>, showing that meme culture
-          belongs on rock-solid infrastructure too.
+          Hosky then brought that same self-aware, zero-pretense dog-coin humor straight to
+          Cardano, showing that meme culture belongs on rock-solid infrastructure too.
         </p>
         <p className="text-sm leading-relaxed text-slate">
           Quantumwoof takes inspiration from all three — Doge’s humor, Shiba Inu’s community
@@ -118,21 +114,18 @@ export default function WhitePaperPage() {
         <SectionLabel tone="blue">02 · Longevity Over One-Wallet Rugs</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
           Somewhere along the way, the joke got hijacked. Too many tokens are engineered for a
-          quick exit, where <strong className="font-semibold text-white">a single address takes
-          it all</strong> and leaves everyone else holding dust. Fun for one wallet, a rug for
-          the rest.
+          quick exit, where a single address takes it all and leaves everyone else holding dust.
+          Fun for one wallet, a rug for the rest.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          Quantumwoof is built around the opposite idea: a{" "}
-          <strong className="font-semibold text-white">sustainable community</strong> for the
-          entire <strong className="font-semibold text-white">woof gang</strong>, one that values{" "}
-          <strong className="font-semibold text-white">longevity for its members</strong> over
-          overnight pumps, empty promises, and hit-and-run charts.
+          Quantumwoof is built around the opposite idea: a sustainable community for the
+          entire woof gang, one that values longevity for its members over overnight pumps,
+          empty promises, and hit-and-run charts.
         </p>
         <p className="text-sm leading-relaxed text-slate">
           That means building something people actually want to be part of — curiosity, culture,
-          and shared ownership that outlasts a single hype cycle. A pack that sticks around beats
-          a chart that doesn’t.
+          and shared ownership that outlasts a single hype cycle. A pack that sticks around
+          beats a chart that doesn’t.
         </p>
       </section>
 
@@ -142,11 +135,10 @@ export default function WhitePaperPage() {
       <section className="relative space-y-2.5 px-5 py-5 sm:px-8">
         <SectionLabel tone="gold">03 · Ushering In the Quantum Era</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          <strong className="font-semibold text-white">Quantumwoof ushers us into a new
-          era</strong>, wrapped in an <strong className="font-semibold text-white">everything
-          quantum</strong> theme for the whole woof gang — playful science, cosmic curiosity, and
-          math with a wink. Where earlier dog coins barked at the old playbook, Quantumwoof
-          points the pack at what comes next.
+          Quantumwoof ushers us into a new era, wrapped in an everything quantum theme for the
+          whole woof gang — playful science, cosmic curiosity, and math with a wink. Where
+          earlier dog coins barked at the old playbook, Quantumwoof points the pack at what
+          comes next.
         </p>
         <blockquote className="relative my-3 overflow-hidden rounded-r-xl bg-gradient-to-r from-white/[0.035] to-transparent py-2.5 pl-4 pr-3 text-sm italic leading-relaxed text-slate-200">
           <span
@@ -157,9 +149,9 @@ export default function WhitePaperPage() {
           maybe the universe really wanted another good dog run.
         </blockquote>
         <p className="text-sm leading-relaxed text-slate">
-          Created August 31, sharing Shiba Inu’s birth month, Quantumwoof has never traded on
-          the elliptic curve — pure mathematics meets pure superposition: minted, unmeasured,
-          and waiting for a lasting community to collapse the wave function on its own terms.
+          Created August 31, sharing Shiba Inu’s birth month, Quantumwoof is waiting for the
+          quantum era to be tradeable — still in quantum superposition: minted, unmeasured, and
+          waiting for a lasting community to collapse the wave function on its own terms.
           Everything quantum.
         </p>
       </section>
@@ -170,11 +162,10 @@ export default function WhitePaperPage() {
       <section className="relative px-5 py-5 sm:px-8">
         <SectionLabel tone="blue">04 · Why Cardano &amp; Token Snapshot</SectionLabel>
         <p className="mt-2 text-sm leading-relaxed text-slate">
-          Built on <strong className="font-semibold text-white">Cardano</strong> for zero
-          full-network downtime since 2017, peer-reviewed Ouroboros proof-of-stake,
-          deterministic eUTXO, and <strong className="font-semibold text-white">native ledger
-          assets</strong> — so Quantumwoof lives directly on the ledger rather than inside a
-          custom token contract prone to approval-drain exploits.
+          Built on Cardano for zero full-network downtime since 2017, peer-reviewed Ouroboros
+          proof-of-stake, deterministic eUTXO, and native ledger assets — so Quantumwoof lives
+          directly on the ledger rather than inside a custom token contract prone to
+          approval-drain exploits.
         </p>
         <p className="mt-2 text-sm leading-relaxed text-slate">
           Longevity needs a foundation that doesn’t break.
