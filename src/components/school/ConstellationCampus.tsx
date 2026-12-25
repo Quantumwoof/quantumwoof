@@ -16,31 +16,92 @@ export interface ConstellationTopicItem {
   firstLessonTitle?: string;
 }
 
-// Desktop ascending constellation coordinates (viewBox 0 0 1000 410)
-const DESKTOP_POINTS: { x: number; y: number; labelDy: number }[] = [
-  { x: 68, y: 312, labelDy: 34 },
-  { x: 170, y: 266, labelDy: 34 },
-  { x: 274, y: 222, labelDy: 34 },
-  { x: 382, y: 196, labelDy: 34 },
-  { x: 486, y: 236, labelDy: 34 },
-  { x: 590, y: 224, labelDy: 34 },
-  { x: 696, y: 162, labelDy: 36 },
-  { x: 806, y: 112, labelDy: 34 },
-  { x: 916, y: 66, labelDy: 34 },
-];
 
-// Mobile zig-zag constellation coordinates (viewBox 0 0 360 520)
-const MOBILE_POINTS: { x: number; y: number; align: "left" | "right" }[] = [
-  { x: 68, y: 42, align: "right" },
-  { x: 278, y: 92, align: "left" },
-  { x: 86, y: 148, align: "right" },
-  { x: 266, y: 204, align: "left" },
-  { x: 76, y: 262, align: "right" },
-  { x: 274, y: 318, align: "left" },
-  { x: 88, y: 374, align: "right" },
-  { x: 264, y: 428, align: "left" },
-  { x: 180, y: 482, align: "right" },
-];
+type Pt = { x: number; y: number };
+
+function pathFrom(points: Pt[]): string {
+  return points
+    .map((pt, i) => (i === 0 ? 'M' : 'L') + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1))
+    .join(' ');
+}
+
+/** Horizontal DNA double helix for the desktop constellation. */
+const D_X0 = 72;
+const D_SPACING = 106;
+const D_CY = 198;
+const D_AMP = 58;
+
+function desktopPhase(x: number) {
+  return -Math.PI / 2 + ((x - D_X0) / D_SPACING) * Math.PI;
+}
+
+function desktopStrand(sign: 1 | -1): string {
+  const pts: Pt[] = [];
+  for (let x = 28; x <= 972; x += 4) {
+    pts.push({ x, y: D_CY + sign * D_AMP * Math.sin(desktopPhase(x)) });
+  }
+  return pathFrom(pts);
+}
+
+const DESKTOP_STRAND_A = desktopStrand(1);
+const DESKTOP_STRAND_B = desktopStrand(-1);
+
+const DESKTOP_RUNGS = Array.from({ length: 34 }, (_, i) => {
+  const x = 40 + i * 27.5;
+  const s = Math.sin(desktopPhase(x));
+  return {
+    x,
+    y1: D_CY + D_AMP * s,
+    y2: D_CY - D_AMP * s,
+    opacity: 0.12 + 0.38 * Math.abs(s),
+  };
+}).filter((r) => Math.abs(r.y1 - r.y2) > 10);
+
+const DESKTOP_POINTS = Array.from({ length: 9 }, (_, i) => {
+  const x = D_X0 + i * D_SPACING;
+  const upper = i % 2 === 0;
+  const y = D_CY + (upper ? -D_AMP : D_AMP);
+  return { x, y, upper };
+});
+
+/** Vertical DNA double helix for the mobile constellation. */
+const M_CX = 180;
+const M_AMP = 42;
+const M_Y0 = 48;
+const M_SPACING = 64;
+
+function mobilePhase(y: number) {
+  return Math.PI / 2 + ((y - M_Y0) / M_SPACING) * Math.PI;
+}
+
+function mobileStrand(sign: 1 | -1): string {
+  const pts: Pt[] = [];
+  for (let y = 16; y <= 590; y += 4) {
+    pts.push({ x: M_CX + sign * M_AMP * Math.sin(mobilePhase(y)), y });
+  }
+  return pathFrom(pts);
+}
+
+const MOBILE_STRAND_A = mobileStrand(1);
+const MOBILE_STRAND_B = mobileStrand(-1);
+
+const MOBILE_RUNGS = Array.from({ length: 28 }, (_, i) => {
+  const y = 24 + i * 20.5;
+  const s = Math.sin(mobilePhase(y));
+  return {
+    y,
+    x1: M_CX + M_AMP * s,
+    x2: M_CX - M_AMP * s,
+    opacity: 0.14 + 0.4 * Math.abs(s),
+  };
+}).filter((r) => Math.abs(r.x1 - r.x2) > 12);
+
+const MOBILE_POINTS = Array.from({ length: 9 }, (_, i) => {
+  const y = M_Y0 + i * M_SPACING;
+  const right = i % 2 === 0;
+  const x = M_CX + (right ? M_AMP : -M_AMP);
+  return { x, y, right };
+});
 
 // Deterministic decorative background stars for the nebula canvas
 const NEBULA_STARS = Array.from({ length: 78 }, (_, i) => {
@@ -183,32 +244,35 @@ export function ConstellationCampus({
             />
           ))}
 
-          {/* Connecting constellation lines */}
-          {topics.slice(0, -1).map((t, i) => {
-            const a = DESKTOP_POINTS[i];
-            const b = DESKTOP_POINTS[i + 1];
-            if (!a || !b) return null;
-            const nextTopic = topics[i + 1];
-            const bothGold = ready && isWoofed(t.slug) && isWoofed(nextTopic.slug);
-            const intoActive = nextTopic.slug === activeSlug || t.slug === activeSlug;
-            const stroke = bothGold
-              ? "#f5c542"
-              : intoActive
-                ? "#3ecfff"
-                : "rgba(212, 196, 253, 0.45)";
-            return (
-              <line
-                key={t.slug + "-line"}
-                x1={a.x}
-                y1={a.y}
-                x2={b.x}
-                y2={b.y}
-                stroke={stroke}
-                strokeWidth={bothGold || intoActive ? 2.2 : 1.35}
-                strokeOpacity={bothGold || intoActive ? 0.9 : 0.6}
-              />
-            );
-          })}
+          {/* DNA double-helix strands + base-pair rungs */}
+          <path
+            d={DESKTOP_STRAND_A}
+            fill="none"
+            stroke="#3ecfff"
+            strokeWidth="2.1"
+            strokeOpacity="0.85"
+            strokeLinecap="round"
+          />
+          <path
+            d={DESKTOP_STRAND_B}
+            fill="none"
+            stroke="#f5c542"
+            strokeWidth="2.1"
+            strokeOpacity="0.72"
+            strokeLinecap="round"
+          />
+          {DESKTOP_RUNGS.map((rung, i) => (
+            <line
+              key={"d-rung-" + i}
+              x1={rung.x}
+              y1={rung.y1}
+              x2={rung.x}
+              y2={rung.y2}
+              stroke="#d4c4fd"
+              strokeWidth="1.15"
+              strokeOpacity={rung.opacity}
+            />
+          ))}
 
           {/* 9 Star Nodes */}
           {topics.map((topic, i) => {
@@ -279,7 +343,7 @@ export function ConstellationCampus({
                 <circle r={isFocused ? 5.2 : 4.2} fill={coreColor} />
                 {/* Star label */}
                 <text
-                  y={pt.labelDy}
+                  y={pt.upper ? (lines.length > 1 ? -52 : -34) : 36}
                   textAnchor="middle"
                   fill={isFocused ? "#ffffff" : stamped ? "#fde68a" : "#cbd5e1"}
                   fontSize="13"
@@ -297,10 +361,10 @@ export function ConstellationCampus({
         </svg>
       </div>
 
-      {/* Mobile vertical zig-zag constellation SVG (shown on small phones) */}
+      {/* Mobile vertical DNA double-helix constellation (shown on small phones) */}
       <div className="relative z-10 mt-4 sm:hidden">
         <svg
-          viewBox="0 0 360 520"
+          viewBox="0 0 360 610"
           className="mx-auto h-auto w-full max-w-[360px] select-none overflow-visible"
           role="img"
           aria-label="Interactive constellation of 9 Woof School astronomy paths"
@@ -323,25 +387,35 @@ export function ConstellationCampus({
             </radialGradient>
           </defs>
 
-          {topics.slice(0, -1).map((t, i) => {
-            const a = MOBILE_POINTS[i];
-            const b = MOBILE_POINTS[i + 1];
-            if (!a || !b) return null;
-            const nextTopic = topics[i + 1];
-            const bothGold = ready && isWoofed(t.slug) && isWoofed(nextTopic.slug);
-            const intoActive = nextTopic.slug === activeSlug || t.slug === activeSlug;
-            return (
-              <line
-                key={t.slug + "-mline"}
-                x1={a.x}
-                y1={a.y}
-                x2={b.x}
-                y2={b.y}
-                stroke={bothGold ? "#f5c542" : intoActive ? "#3ecfff" : "rgba(212,196,253,0.45)"}
-                strokeWidth={bothGold || intoActive ? 2.1 : 1.3}
-              />
-            );
-          })}
+          {/* DNA double-helix strands + base-pair rungs */}
+          <path
+            d={MOBILE_STRAND_A}
+            fill="none"
+            stroke="#3ecfff"
+            strokeWidth="2.2"
+            strokeOpacity="0.88"
+            strokeLinecap="round"
+          />
+          <path
+            d={MOBILE_STRAND_B}
+            fill="none"
+            stroke="#f5c542"
+            strokeWidth="2.2"
+            strokeOpacity="0.74"
+            strokeLinecap="round"
+          />
+          {MOBILE_RUNGS.map((rung, i) => (
+            <line
+              key={"m-rung-" + i}
+              x1={rung.x1}
+              y1={rung.y}
+              x2={rung.x2}
+              y2={rung.y}
+              stroke="#d4c4fd"
+              strokeWidth="1.2"
+              strokeOpacity={rung.opacity}
+            />
+          ))}
 
           {topics.map((topic, i) => {
             const pt = MOBILE_POINTS[i];
@@ -353,9 +427,10 @@ export function ConstellationCampus({
               : isFocused
                 ? "url(#m-star-blue)"
                 : "url(#m-star-violet)";
-            const textX = i === 8 ? 0 : pt.align === "right" ? 26 : -26;
-            const textY = i === 8 ? 28 : 4;
-            const anchor = i === 8 ? "middle" : pt.align === "right" ? "start" : "end";
+            // Labels sit outside the helix, in the side margins, so they stay clear of the strands.
+            const textX = pt.right ? 22 : -22;
+            const textY = 4;
+            const anchor = pt.right ? "start" : "end";
             return (
               <g
                 key={topic.slug}
