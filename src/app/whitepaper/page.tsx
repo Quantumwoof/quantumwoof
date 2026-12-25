@@ -18,7 +18,7 @@ const snapshot = [
   { label: "Total supply", value: "~100 quadrillion Quantumwoof" },
   {
     label: "Ethos",
-    value: "Everything quantum — community first, big ideas, zero quick-rug mindset",
+    value: "Everything quantum — ushering us into the quantum era, community first, zero quick-rug mindset",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function WhitePaperPage() {
             Quantumwoof
           </h1>
           <p className="text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
-            Everything Quantum. Bringing Back the Good Times.
+            Ushering Us Into the Quantum Era. Bringing Back the Good Times.
           </p>
         </div>
         <p className="text-xs text-slate-muted sm:text-sm">
@@ -79,15 +79,19 @@ export default function WhitePaperPage() {
 
       {/* 01 */}
       <section className="relative space-y-2 px-5 py-5 sm:px-8">
-        <SectionLabel tone="gold">01 · Superposition of the Good Times</SectionLabel>
+        <SectionLabel tone="gold">01 · The Good Times</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Dogecoin launched on December 6, 2013, when Billy Markus spent about three hours on a
-          find-and-replace — Ctrl+F “Bitcoin,” swap in “Dogecoin” — to parody the “serious”
-          clone coins. The joke accidentally became a movement.
+          <strong className="font-semibold text-white">Dogecoin</strong> launched on December 6,
+          2013 with no white paper at all — just a three-hour parody of the “serious” clone
+          coins, a forum post, and a motto (<em>Do Only Good Everyday</em>).
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          Shiba Inu followed in August 2020 with a “WoofPaper” and turned pure internet humor
-          into life-changing numbers. A good joke and a real crowd beat a stiff pitch deck.
+          <strong className="font-semibold text-white">Shiba Inu</strong> followed in August 2020
+          with a playful “WoofPaper” — an experiment in spontaneous, gatekeeper-free community
+          building that turned internet humor into life-changing numbers.
+        </p>
+        <p className="text-sm leading-relaxed text-slate">
+          Both proved a real crowd and a good joke beat a stiff pitch deck every time.
         </p>
       </section>
 
@@ -97,7 +101,7 @@ export default function WhitePaperPage() {
       <section className="relative space-y-2 px-5 py-5 sm:px-8">
         <SectionLabel tone="blue">02 · Decoherence</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Then the copycats showed up — overnight rugs with zero community, zero craft, and zero
+          Then the copycats arrived — overnight rugs with zero community, zero craft, and zero
           ambition to build anything big. Fun while it lasted, for exactly one wallet.
         </p>
       </section>
@@ -108,8 +112,10 @@ export default function WhitePaperPage() {
       <section className="relative space-y-2 px-5 py-5 sm:px-8">
         <SectionLabel tone="gold">03 · Everything Quantum</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Quantumwoof is here to flip the script with <strong className="font-semibold text-white">Hosky</strong> —
-          building a real pack and a real world before a single chart exists.
+          <strong className="font-semibold text-white">Quantumwoof is ushering us into the quantum
+          era</strong> — carrying Doge’s zero-ego humor and SHIB’s community-first spirit forward
+          with <strong className="font-semibold text-white">Hosky</strong>, building a real pack
+          and a real world before a single chart exists.
         </p>
         <blockquote className="relative my-3 overflow-hidden rounded-r-xl bg-gradient-to-r from-white/[0.035] to-transparent py-2.5 pl-4 pr-3 text-sm italic leading-relaxed text-slate-200">
           <span
@@ -120,7 +126,7 @@ export default function WhitePaperPage() {
           maybe the universe really wanted another good dog run.
         </blockquote>
         <p className="text-sm leading-relaxed text-slate">
-          Created on August 31, sharing Shiba Inu’s birth month, Quantumwoof has never traded on
+          Created August 31, sharing SHIB’s birth month, Quantumwoof has never traded on
           the elliptic curve — pure mathematics meets pure superposition: minted, unmeasured,
           and waiting for the community to collapse the wave function. Everything quantum.
         </p>
@@ -132,11 +138,10 @@ export default function WhitePaperPage() {
       <section className="relative px-5 py-5 sm:px-8">
         <SectionLabel tone="blue">04 · Why Cardano &amp; Token Snapshot</SectionLabel>
         <p className="mt-2 text-sm leading-relaxed text-slate">
-          Built on <strong className="font-semibold text-white">Cardano</strong>: zero
-          full-network downtime since 2017, peer-reviewed Ouroboros proof-of-stake, and
-          deterministic eUTXO. As a native ledger asset, Quantumwoof lives directly on the
-          ledger — no custom token contract, and none of the approval-drain exploits those have
-          been prone to elsewhere.
+          Built on <strong className="font-semibold text-white">Cardano</strong> for zero
+          full-network downtime since 2017, peer-reviewed Ouroboros proof-of-stake,
+          deterministic eUTXO, and native ledger assets — so Quantumwoof lives directly on the
+          ledger instead of a custom token contract prone to approval-drain exploits.
         </p>
         <dl className="mt-3 divide-y divide-white/[0.06] border-y border-white/[0.06]">
           {snapshot.map((row) => (
