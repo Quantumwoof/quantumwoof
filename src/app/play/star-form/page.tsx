@@ -19,7 +19,7 @@ export default function StarFormPage() {
         <p className="mt-1 max-w-2xl text-sm text-slate sm:mt-2 sm:text-base">
           Gather gas, make stars for speed boosts, and travel farther than anyone — the all-time top 5 is ranked by distance.{" "}
           <Link href="/" className="text-electric hover:underline">
-            Back to the garden
+            Back to Home
           </Link>
         </p>
       </div>

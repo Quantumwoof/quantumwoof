@@ -1249,7 +1249,7 @@ export function HoskyStarForm() {
                   Back to page
                 </button>
               ) : (
-                <Link href="/" className="text-sm text-electric hover:underline">Back to the garden</Link>
+                <Link href="/" className="text-sm text-electric hover:underline">Back to Home</Link>
               )}
               <button type="button" onClick={start} data-testid="sf-again" className="rounded-full bg-electric px-6 py-2.5 text-sm font-semibold text-navy transition hover:bg-white">
                 Play again
