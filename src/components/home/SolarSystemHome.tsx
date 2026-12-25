@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
@@ -544,6 +545,27 @@ export function SolarSystemHome() {
               "radial-gradient(ellipse 55% 42% at 18% 22%, rgba(62, 207, 255, 0.14), transparent 65%), radial-gradient(ellipse 50% 38% at 84% 78%, rgba(184, 160, 248, 0.15), transparent 65%), radial-gradient(ellipse 40% 34% at 50% 52%, rgba(245, 197, 66, 0.14), transparent 62%)",
           }}
         />
+
+
+        {/* Minimal Hosky brand badge — logo + wordmark only, no nav */}
+        <div
+          className="pointer-events-none absolute left-3 top-3 z-30 flex items-center gap-2 rounded-full border border-white/15 bg-[#050c1e]/80 py-1 pl-1 pr-3.5 shadow-[0_8px_24px_rgba(0,0,0,0.45)] backdrop-blur-md sm:left-5 sm:top-5 sm:gap-2.5 sm:py-1.5 sm:pl-1.5 sm:pr-4"
+          aria-label="Quantumwoof"
+        >
+          <span className="relative block h-8 w-8 overflow-hidden rounded-full ring-1 ring-white/25 sm:h-10 sm:w-10">
+            <Image
+              src="/hosky-mark.png"
+              alt="Hosky logo"
+              width={80}
+              height={119}
+              className="absolute left-1/2 top-[46%] h-[118%] w-auto max-w-none -translate-x-1/2 -translate-y-1/2 object-cover"
+              priority
+            />
+          </span>
+          <span className="text-sm font-semibold tracking-wide text-white sm:text-base">
+            Quantumwoof
+          </span>
+        </div>
 
         <canvas
           ref={canvasRef}
