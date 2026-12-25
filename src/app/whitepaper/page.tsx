@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { READY_TOPIC_COUNT } from "@/content/woofSchool";
 import { pageMetadata } from "@/lib/page-metadata";
 
@@ -41,14 +40,6 @@ export default function WhitePaperPage() {
           learners mint a <span className="text-electric">Wooftag</span> — a fun completion
           credential with no cash value, never framed as income or financial advice.
         </p>
-        <div className="pt-1">
-          <Link
-            href="/school"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:underline"
-          >
-            Enter Woof School →
-          </Link>
-        </div>
       </section>
 
       <section className="bento-card space-y-3 p-5 sm:p-6">
@@ -60,14 +51,6 @@ export default function WhitePaperPage() {
           stars for speed boosts, bank high-mass stars, and dodge hazards alongside remnants
           to travel as far as you can.
         </p>
-        <div className="pt-1">
-          <Link
-            href="/play/star-form"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-electric hover:underline"
-          >
-            Play Hosky Star Form →
-          </Link>
-        </div>
       </section>
 
       <section className="bento-card space-y-3 p-5 sm:p-6">
@@ -79,28 +62,14 @@ export default function WhitePaperPage() {
           installs cleanly as a Progressive Web App (PWA) so it feels snappy on phones and
           desktops alike.
         </p>
-        <div className="flex flex-wrap gap-4 pt-1 text-sm">
-          <Link href="/garden" className="font-medium text-electric hover:underline">
-            Visit Garden Courtyard →
-          </Link>
-          <Link href="/notes" className="font-medium text-lavender hover:underline">
-            Read Field Notes →
-          </Link>
-        </div>
       </section>
 
       <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm text-slate">
         <h2 className="text-base font-semibold text-white">Porch rules &amp; transparency</h2>
         <p className="mt-1.5 leading-relaxed">
-          Everything on Quantumwoof is free and for curiosity. Read our{" "}
-          <Link href="/privacy" className="text-electric hover:underline">
-            Privacy
-          </Link>{" "}
-          and{" "}
-          <Link href="/terms" className="text-electric hover:underline">
-            Terms
-          </Link>{" "}
-          pages for how browser progress, optional X sign-in, and house rules work.
+          Everything on Quantumwoof is free and for curiosity. Browser progress,
+          optional X sign-in, and house rules are described in the Privacy and Terms
+          notes.
         </p>
       </section>
     </div>

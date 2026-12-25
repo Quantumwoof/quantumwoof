@@ -22,26 +22,14 @@ export default function OfflinePage() {
       </h1>
       <p className="mt-3 text-slate">
         You look offline, and this page has not been sniffed on this device yet. Pages you
-        already opened still work — try one below, or come back when the signal returns.
+        already opened still work — try Home, or come back when the signal returns.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         <a
           href="/"
           className="rounded-full bg-electric/15 px-4 py-2 text-sm font-medium text-electric ring-1 ring-electric/30 transition hover:bg-electric/25 hover:text-white"
         >
-          Back to the garden
-        </a>
-        <a
-          href="/school"
-          className="rounded-full px-4 py-2 text-sm text-slate ring-1 ring-white/15 transition hover:bg-white/5 hover:text-white"
-        >
-          School
-        </a>
-        <a
-          href="/notes"
-          className="rounded-full px-4 py-2 text-sm text-slate ring-1 ring-white/15 transition hover:bg-white/5 hover:text-white"
-        >
-          Notes
+          Back to Home
         </a>
       </div>
       <p className="mt-10 font-mono text-xs text-slate-muted">offline · QuantumWoof garden</p>

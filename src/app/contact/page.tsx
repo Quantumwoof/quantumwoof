@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Socials } from "@/components/Socials";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/page-metadata";
@@ -46,17 +45,6 @@ export default function ContactPage() {
           </a>
           .
         </p>
-        <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-muted">
-          <Link href="/privacy" className="text-electric hover:underline">
-            Privacy
-          </Link>
-          <Link href="/terms" className="text-electric hover:underline">
-            Terms
-          </Link>
-          <Link href="/" className="text-slate hover:text-white">
-            ← Back to Solar System
-          </Link>
-        </div>
       </section>
     </div>
   );

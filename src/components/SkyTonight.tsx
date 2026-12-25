@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo } from "react";
 import { CountryPicker } from "@/components/CountryPicker";
 import { seasonLabel } from "@/content/tonightStars";
@@ -97,15 +96,6 @@ export function SkyTonight() {
                 </li>
               ))}
             </ul>
-
-            <p className="text-xs text-slate-muted">Up there tonight → see how stars like these form</p>
-
-            <Link
-              href="/play/star-form"
-              className="inline-flex w-full items-center justify-center rounded-full bg-lavender px-5 py-3 text-sm font-semibold text-navy transition hover:bg-lavender-soft sm:w-auto"
-            >
-              Game: Hosky Star Form
-            </Link>
           </>
         )}
       </div>
