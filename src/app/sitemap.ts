@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     page("/", 1, "daily"),
+    page("/garden", 0.8),
     page("/school", 0.9),
     ...schoolTopics
       .filter((t) => t.status === "ready")
@@ -23,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/play/star-form", 0.5),
     page("/notes", 0.6),
     ...notes.map((n) => page(`/notes/${n.slug}`, 0.5, "monthly", n.date)),
+    page("/whitepaper", 0.5),
+    page("/contact", 0.4),
     page("/privacy", 0.2, "yearly"),
     page("/terms", 0.2, "yearly"),
   ];

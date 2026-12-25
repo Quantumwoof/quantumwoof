@@ -430,3 +430,74 @@ body {
     animation: none !important;
   }
 }
+
+
+/* —— Solar-system home & constellation school —— */
+@keyframes solar-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 28px rgba(251, 191, 36, 0.72));
+  }
+  50% {
+    transform: scale(1.045);
+    filter: drop-shadow(0 0 44px rgba(251, 191, 36, 0.95));
+  }
+}
+
+@keyframes solar-rays-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes node-ring-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.24);
+    opacity: 0.25;
+  }
+}
+
+@keyframes holo-foil {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.solar-sun-core {
+  animation: solar-pulse 4.5s ease-in-out infinite;
+}
+
+.solar-rays {
+  animation: solar-rays-spin 64s linear infinite;
+}
+
+.constellation-pulse-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: node-ring-pulse 2.6s ease-in-out infinite;
+}
+
+.holo-sheen {
+  background: linear-gradient(
+    118deg,
+    rgba(62, 207, 255, 0.14) 0%,
+    rgba(212, 196, 253, 0.18) 28%,
+    rgba(245, 197, 66, 0.18) 52%,
+    rgba(62, 207, 255, 0.14) 76%,
+    rgba(212, 196, 253, 0.16) 100%
+  );
+  background-size: 240% 240%;
+  animation: holo-foil 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .solar-sun-core,
+  .solar-rays,
+  .constellation-pulse-ring,
+  .holo-sheen {
+    animation: none !important;
+  }
+}
