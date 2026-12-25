@@ -1,77 +1,89 @@
 import type { Metadata } from "next";
-import { READY_TOPIC_COUNT } from "@/content/woofSchool";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "White Paper · Quantumwoof",
+  title: "White Paper · Quantumwoof Coin",
   description:
-    "How Quantumwoof works — Hosky's open-campus astronomy garden, Woof School, Hosky Star Form, and Wooftags.",
+    "The Quantumwoof coin white paper — remembering the good times of Doge and Shiba Inu, and building a real community with Hosky before the coin goes live for trading on Cardano.",
   path: "/whitepaper",
 });
 
+const snapshot = [
+  { label: "Network", value: "Cardano" },
+  { label: "Trading status", value: "Created — not live for trading yet" },
+  { label: "Total supply", value: "~100 quadrillion Quantumwoof" },
+  { label: "Focus", value: "Community first, real creativity, zero quick-rug mindset" },
+];
+
 export default function WhitePaperPage() {
   return (
-    <div className="mx-auto max-w-3xl space-y-3">
+    <div className="mx-auto max-w-2xl space-y-3">
       <header className="space-y-1.5">
-        <p className="card-label text-lavender">Field manual · White Paper</p>
+        <p className="card-label text-[#38bdf8]">White Paper · Quantumwoof Coin</p>
         <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
-          Quantumwoof Overview
+          Bringing Back the Good Times
         </h1>
-        <p className="text-sm leading-relaxed text-slate sm:text-base">
-          Quantumwoof is a free, open-campus astronomy garden led by Hosky. No account is
-          needed to learn about the sky, read field notes, or play Hosky Star Form — wherever
-          you are in the world.
+        <p className="inline-flex items-center rounded-full border border-white/[0.1] bg-slate-950/55 px-2.5 py-1 text-xs text-slate backdrop-blur-md">
+          Cardano · Not live for trading yet
         </p>
       </header>
 
-      <section className="bento-card space-y-2 p-4 sm:p-5">
-        <p className="card-label text-gold">01 · Open Campus (Woof School)</p>
-        <h2 className="text-lg font-semibold text-white">
-          {READY_TOPIC_COUNT} micro-lesson paths, zero gates
+      <section className="bento-card space-y-1.5 p-4 sm:p-5">
+        <p className="card-label text-[#fbbf24]">01 · Remembering the Good Times</p>
+        <h2 className="text-lg font-semibold tracking-tight text-white">
+          When a coin felt like a shared good time
         </h2>
         <p className="text-sm leading-relaxed text-slate">
-          Woof School teaches night-sky fundamentals in short visual slides paired with a
-          Tiny Woof Check at the end of each path. Guided order is recommended, but every
-          topic stays open so anyone can explore in any order.
-        </p>
-        <p className="text-sm leading-relaxed text-slate">
-          Finishing all {READY_TOPIC_COUNT} open paths unlocks the playful{" "}
-          <span className="text-lavender">Certified Nebula Sniffer</span> sticker and lets
-          learners mint a <span className="text-electric">Wooftag</span> — a fun completion
-          credential with no cash value, never framed as income or financial advice.
+          There was a real moment when coins like Doge and Shiba Inu reached huge numbers,
+          brought people together, and changed a lot of lives. It was not corporate hype.
+          It was humor, belief, and a community that actually enjoyed showing up.
         </p>
       </section>
 
-      <section className="bento-card space-y-2 p-4 sm:p-5">
-        <p className="card-label text-electric">02 · Recess Game</p>
-        <h2 className="text-lg font-semibold text-white">Hosky Star Form</h2>
+      <section className="bento-card space-y-1.5 p-4 sm:p-5">
+        <p className="card-label text-[#38bdf8]">02 · Why Things Changed</p>
+        <h2 className="text-lg font-semibold tracking-tight text-white">
+          Quick gains replaced the community
+        </h2>
         <p className="text-sm leading-relaxed text-slate">
-          Hosky Star Form turns stellar evolution into a browser game: collect interstellar
-          gas, compress clouds across the M · K · G · F · A · B · O spectral ladder, detonate
-          stars for speed boosts, bank high-mass stars, and dodge hazards alongside remnants
-          to travel as far as you can.
+          Too many launches since then have been the opposite: quick-gain rugs spun up
+          overnight, with no real community, no care, and no inspiration to build anything
+          big or lasting.
         </p>
       </section>
 
-      <section className="bento-card space-y-2 p-4 sm:p-5">
-        <p className="card-label text-electric-dim">03 · Country-Honest Sky &amp; PWA</p>
-        <h2 className="text-lg font-semibold text-white">Global sky, lightweight web app</h2>
+      <section className="bento-card space-y-1.5 p-4 sm:p-5">
+        <p className="card-label text-[#fbbf24]">03 · What Quantumwoof Is Here For</p>
+        <h2 className="text-lg font-semibold tracking-tight text-white">
+          The good times, built the right way
+        </h2>
         <p className="text-sm leading-relaxed text-slate">
-          Quantumwoof&apos;s observatory asks for your country locally before personalizing
-          tonight&apos;s visible stars, without baking one country into shared links. The site
-          installs cleanly as a Progressive Web App (PWA) so it feels snappy on phones and
-          desktops alike.
+          Quantumwoof wants to bring back those good times the right way — building a real
+          community and something memorable with Hosky first, before chasing charts. The coin
+          has been created on Cardano, and it has not been put online for trading yet,
+          because the community and the vision come first.
         </p>
       </section>
 
-      <section className="bento-card p-4 text-sm text-slate">
-        <h2 className="text-base font-semibold text-white">Porch rules &amp; transparency</h2>
-        <p className="mt-1.5 leading-relaxed">
-          Everything on Quantumwoof is free and for curiosity. Browser progress,
-          optional X sign-in, and house rules are described in the Privacy and Terms
-          notes.
-        </p>
+      <section className="bento-card p-4 sm:p-5">
+        <p className="card-label text-[#38bdf8]">04 · Token Snapshot</p>
+        <dl className="mt-2 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+          {snapshot.map((row) => (
+            <div
+              key={row.label}
+              className="flex flex-col gap-0.5 py-2.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+            >
+              <dt className="text-sm text-white">{row.label}</dt>
+              <dd className="text-sm text-slate sm:text-right">{row.value}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
+
+      <p className="px-1 text-xs leading-relaxed text-slate-muted">
+        Quantumwoof is a community meme coin built for good times and big ideas, not
+        financial advice or a promise of returns.
+      </p>
     </div>
   );
 }
