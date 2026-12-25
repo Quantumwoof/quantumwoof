@@ -321,16 +321,10 @@ export function SolarSystemHome() {
   const planetRefs = useRef<(HTMLAnchorElement | null)[]>([]);
   const hoskyRef = useRef<HTMLDivElement | null>(null);
 
-  const [paused, setPaused] = useState(false);
   const [hoveredId, setHoveredId] = useState<PlanetId | null>(null);
   const [stageSize, setStageSize] = useState({ width: 1080, height: 610 });
 
-  const pausedRef = useRef(false);
   const hoveredRef = useRef<PlanetId | null>(null);
-
-  useEffect(() => {
-    pausedRef.current = paused;
-  }, [paused]);
 
   useEffect(() => {
     hoveredRef.current = hoveredId;
@@ -369,7 +363,7 @@ export function SolarSystemHome() {
 
     const isMobile = width < 640;
     const cx = width / 2;
-    const cy = height * (isMobile ? 0.47 : 0.52);
+    const cy = height * (0.5);
 
     const starColors = ["#ffffff", "#7dd3fc", "#d4c4fd", "#fde68a"];
     const starCount = isMobile ? 95 : 170;
@@ -410,7 +404,7 @@ export function SolarSystemHome() {
       lastTs = now;
 
       const targetSpeed =
-        prefersReduced || pausedRef.current
+        prefersReduced
           ? 0
           : hoveredRef.current
             ? 0.08
@@ -420,7 +414,7 @@ export function SolarSystemHome() {
       orbitTime += rawDt * speedFactor;
       jumpTime +=
         rawDt *
-        (prefersReduced || pausedRef.current ? 0 : Math.max(0.25, speedFactor));
+        (prefersReduced ? 0 : Math.max(0.25, speedFactor));
 
       ctx.clearRect(0, 0, width, height);
 
@@ -493,7 +487,7 @@ export function SolarSystemHome() {
           "deg)";
       }
 
-      if (!prefersReduced && !pausedRef.current && Math.random() < 0.72) {
+      if (!prefersReduced && Math.random() < 0.72) {
         sparkles.push({
           x: hx - facing * (isMobile ? 16 : 24) + (Math.random() - 0.5) * 8,
           y: hy + 6 + (Math.random() - 0.5) * 8,
@@ -535,16 +529,13 @@ export function SolarSystemHome() {
 
   const isMobile = stageSize.width < 640;
   const sunSize = isMobile ? 76 : 124;
-  const hoveredPlanet = hoveredId
-    ? PLANETS.find((p) => p.id === hoveredId) ?? null
-    : null;
 
   return (
-    <section aria-label="Quantumwoof Solar System" className="space-y-4">
-      <div
-        ref={stageRef}
-        className="relative isolate h-[560px] w-full overflow-hidden rounded-3xl border border-white/12 bg-[#020617] shadow-[0_24px_80px_rgba(0,0,0,0.65)] sm:h-[620px]"
-      >
+    <section
+      aria-label="Quantumwoof Solar System"
+      ref={stageRef}
+      className="relative isolate h-dvh w-full overflow-hidden bg-[#020617]"
+    >
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0"
@@ -574,7 +565,7 @@ export function SolarSystemHome() {
               <ellipse
                 key={p.id}
                 cx={stageSize.width / 2}
-                cy={stageSize.height * (isMobile ? 0.47 : 0.52)}
+                cy={stageSize.height * (0.5)}
                 rx={rx}
                 ry={ry}
                 fill="none"
@@ -586,30 +577,10 @@ export function SolarSystemHome() {
           })}
         </svg>
 
-        <div className="pointer-events-none absolute inset-x-3 top-3.5 z-30 flex items-center justify-between gap-2 sm:inset-x-6 sm:top-5">
-          <div className="pointer-events-auto rounded-full border border-white/10 bg-[#050c1e]/75 px-3 py-1 text-[0.68rem] tracking-wide text-slate backdrop-blur-md sm:text-xs">
-            Tap any planet to explore ·{" "}
-            <span className="text-gold">Hosky&apos;s solar garden</span>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setPaused((prev) => !prev)}
-            aria-pressed={paused}
-            className="pointer-events-auto inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/15 bg-[#050c1e]/80 px-3 py-1 text-xs font-medium text-white backdrop-blur-md transition hover:border-electric/50 hover:text-electric"
-          >
-            <span
-              className={"h-1.5 w-1.5 rounded-full " + (paused ? "bg-gold" : "bg-electric")}
-              aria-hidden="true"
-            />
-            {paused ? "Play orbit" : "Pause orbit"}
-          </button>
-        </div>
-
         <div
           aria-hidden="true"
           className="pointer-events-none absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2"
-          style={{ top: isMobile ? "47%" : "52%" }}
+          style={{ top: "50%" }}
         >
           <div
             className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full blur-2xl"
@@ -699,54 +670,6 @@ export function SolarSystemHome() {
           <LeapingHoskySvg />
         </div>
 
-        <div className="pointer-events-none absolute inset-x-4 bottom-3.5 z-30 flex justify-center">
-          <p className="rounded-full border border-white/10 bg-[#050c1e]/80 px-3.5 py-1 text-center text-[0.7rem] text-slate backdrop-blur-md sm:text-xs">
-            {hoveredPlanet ? (
-              <>
-                <span className="font-semibold text-white">{hoveredPlanet.label}</span>
-                {" · "}
-                {hoveredPlanet.subtitle}
-              </>
-            ) : (
-              "Six worlds in orbit · Hosky leaps between them as they spin"
-            )}
-          </p>
-        </div>
-      </div>
-
-      <nav
-        aria-label="Planet quick links"
-        className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6"
-      >
-        {PLANETS.map((planet) => (
-          <Link
-            key={planet.id}
-            href={planet.href}
-            onMouseEnter={() => setHoveredId(planet.id)}
-            onMouseLeave={() =>
-              setHoveredId((cur) => (cur === planet.id ? null : cur))
-            }
-            className="group flex items-center gap-2.5 rounded-2xl border border-white/10 bg-[#081229]/80 px-3.5 py-2.5 text-left backdrop-blur-md transition hover:border-electric/45 hover:bg-[#0e1c3a]"
-          >
-            <span
-              className="h-2.5 w-2.5 shrink-0 rounded-full"
-              style={{
-                backgroundColor: planet.accent,
-                boxShadow: "0 0 10px " + planet.glow,
-              }}
-              aria-hidden="true"
-            />
-            <span className="min-w-0">
-              <span className="block truncate text-xs font-semibold text-white group-hover:text-electric sm:text-sm">
-                {planet.label}
-              </span>
-              <span className="block truncate text-[0.68rem] text-slate-muted">
-                {planet.subtitle}
-              </span>
-            </span>
-          </Link>
-        ))}
-      </nav>
     </section>
   );
 }
