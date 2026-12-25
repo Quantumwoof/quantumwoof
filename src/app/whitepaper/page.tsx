@@ -4,12 +4,13 @@ import { pageMetadata } from "@/lib/page-metadata";
 export const metadata: Metadata = pageMetadata({
   title: "White Paper · Quantumwoof Coin",
   description:
-    "The Quantumwoof coin white paper — everything quantum. Bringing back the good times of Doge and Shiba Inu with a real community and Hosky, on Cardano, before the coin goes live for trading.",
+    "The Quantumwoof coin white paper — inspired by Dogecoin, Shiba Inu and Hosky, ushering the woof gang into the quantum era on Cardano, before the coin goes live for trading.",
   path: "/whitepaper",
 });
 
 const snapshot = [
   { label: "Created", value: "August 31" },
+  { label: "Inspired by", value: "Dogecoin, Shiba Inu & Hosky" },
   { label: "Network", value: "Cardano (native ledger asset)" },
   {
     label: "Trading status",
@@ -18,7 +19,8 @@ const snapshot = [
   { label: "Total supply", value: "~100 quadrillion Quantumwoof" },
   {
     label: "Ethos",
-    value: "Everything quantum — ushering us into the quantum era, community first, zero quick-rug mindset",
+    value:
+      "Everything quantum — built for the woof gang’s longevity, never for a single address to take it all",
   },
 ];
 
@@ -66,56 +68,85 @@ export default function WhitePaperPage() {
             Quantumwoof
           </h1>
           <p className="text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
-            Ushering Us Into the Quantum Era. Bringing Back the Good Times.
+            Ushering the Woof Gang Into the Quantum Era.
           </p>
         </div>
         <p className="text-xs text-slate-muted sm:text-sm">
-          Created August 31 <span aria-hidden className="px-1 text-white/25">·</span> Mascot: Hosky{" "}
-          <span aria-hidden className="px-1 text-white/25">·</span> Supply: ~100 Quadrillion
+          Created August 31 <span aria-hidden className="px-1 text-white/25">·</span> Inspired by
+          Doge, Shiba Inu &amp; Hosky <span aria-hidden className="px-1 text-white/25">·</span>{" "}
+          Supply: ~100 Quadrillion
         </p>
       </header>
 
       <Divider />
 
       {/* 01 */}
-      <section className="relative space-y-2 px-5 py-5 sm:px-8">
-        <SectionLabel tone="gold">01 · The Good Times</SectionLabel>
+      <section className="relative space-y-2.5 px-5 py-5 sm:px-8">
+        <SectionLabel tone="gold">01 · Standing on Three Shoulders</SectionLabel>
+        <p className="text-sm leading-relaxed text-slate">
+          Every good dog has a lineage, and Quantumwoof’s runs through three coins that gave
+          meme culture a soul.
+        </p>
         <p className="text-sm leading-relaxed text-slate">
           <strong className="font-semibold text-white">Dogecoin</strong> launched on December 6,
           2013 with no white paper at all — just a three-hour parody of the “serious” clone
-          coins, a forum post, and a motto (<em>Do Only Good Everyday</em>).
+          coins, a forum post, and a motto: <em>Do Only Good Everyday</em>. It proved a coin
+          could be funny on purpose and still be loved for it.
         </p>
         <p className="text-sm leading-relaxed text-slate">
           <strong className="font-semibold text-white">Shiba Inu</strong> followed in August 2020
-          with a playful “WoofPaper” — an experiment in spontaneous, gatekeeper-free community
-          building that turned internet humor into life-changing numbers.
+          with its playful <strong className="font-semibold text-white">WoofPaper</strong>, an
+          experiment in spontaneous, gatekeeper-free community building that showed what a crowd
+          can create from scratch when nobody is standing at the door.
         </p>
         <p className="text-sm leading-relaxed text-slate">
-          Both proved a real crowd and a good joke beat a stiff pitch deck every time.
+          <strong className="font-semibold text-white">Hosky</strong> then brought that same
+          self-aware, zero-pretense dog-coin humor straight to{" "}
+          <strong className="font-semibold text-white">Cardano</strong>, showing that meme culture
+          belongs on rock-solid infrastructure too.
+        </p>
+        <p className="text-sm leading-relaxed text-slate">
+          Quantumwoof takes inspiration from all three — Doge’s humor, Shiba Inu’s community
+          spirit, and Hosky’s Cardano home — and carries the torch forward.
         </p>
       </section>
 
       <Divider />
 
       {/* 02 */}
-      <section className="relative space-y-2 px-5 py-5 sm:px-8">
-        <SectionLabel tone="blue">02 · Decoherence</SectionLabel>
+      <section className="relative space-y-2.5 px-5 py-5 sm:px-8">
+        <SectionLabel tone="blue">02 · Longevity Over One-Wallet Rugs</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          Then the copycats arrived — overnight rugs with zero community, zero craft, and zero
-          ambition to build anything big. Fun while it lasted, for exactly one wallet.
+          Somewhere along the way, the joke got hijacked. Too many tokens are engineered for a
+          quick exit, where <strong className="font-semibold text-white">a single address takes
+          it all</strong> and leaves everyone else holding dust. Fun for one wallet, a rug for
+          the rest.
+        </p>
+        <p className="text-sm leading-relaxed text-slate">
+          Quantumwoof is built around the opposite idea: a{" "}
+          <strong className="font-semibold text-white">sustainable community</strong> for the
+          entire <strong className="font-semibold text-white">woof gang</strong>, one that values{" "}
+          <strong className="font-semibold text-white">longevity for its members</strong> over
+          overnight pumps, empty promises, and hit-and-run charts.
+        </p>
+        <p className="text-sm leading-relaxed text-slate">
+          That means building something people actually want to be part of — curiosity, culture,
+          and shared ownership that outlasts a single hype cycle. A pack that sticks around beats
+          a chart that doesn’t.
         </p>
       </section>
 
       <Divider />
 
       {/* 03 */}
-      <section className="relative space-y-2 px-5 py-5 sm:px-8">
-        <SectionLabel tone="gold">03 · Everything Quantum</SectionLabel>
+      <section className="relative space-y-2.5 px-5 py-5 sm:px-8">
+        <SectionLabel tone="gold">03 · Ushering In the Quantum Era</SectionLabel>
         <p className="text-sm leading-relaxed text-slate">
-          <strong className="font-semibold text-white">Quantumwoof is ushering us into the quantum
-          era</strong> — carrying Doge’s zero-ego humor and SHIB’s community-first spirit forward
-          with <strong className="font-semibold text-white">Hosky</strong>, building a real pack
-          and a real world before a single chart exists.
+          <strong className="font-semibold text-white">Quantumwoof ushers us into a new
+          era</strong>, wrapped in an <strong className="font-semibold text-white">everything
+          quantum</strong> theme for the whole woof gang — playful science, cosmic curiosity, and
+          math with a wink. Where earlier dog coins barked at the old playbook, Quantumwoof
+          points the pack at what comes next.
         </p>
         <blockquote className="relative my-3 overflow-hidden rounded-r-xl bg-gradient-to-r from-white/[0.035] to-transparent py-2.5 pl-4 pr-3 text-sm italic leading-relaxed text-slate-200">
           <span
@@ -126,9 +157,10 @@ export default function WhitePaperPage() {
           maybe the universe really wanted another good dog run.
         </blockquote>
         <p className="text-sm leading-relaxed text-slate">
-          Created August 31, sharing SHIB’s birth month, Quantumwoof has never traded on
+          Created August 31, sharing Shiba Inu’s birth month, Quantumwoof has never traded on
           the elliptic curve — pure mathematics meets pure superposition: minted, unmeasured,
-          and waiting for the community to collapse the wave function. Everything quantum.
+          and waiting for a lasting community to collapse the wave function on its own terms.
+          Everything quantum.
         </p>
       </section>
 
@@ -140,8 +172,12 @@ export default function WhitePaperPage() {
         <p className="mt-2 text-sm leading-relaxed text-slate">
           Built on <strong className="font-semibold text-white">Cardano</strong> for zero
           full-network downtime since 2017, peer-reviewed Ouroboros proof-of-stake,
-          deterministic eUTXO, and native ledger assets — so Quantumwoof lives directly on the
-          ledger instead of a custom token contract prone to approval-drain exploits.
+          deterministic eUTXO, and <strong className="font-semibold text-white">native ledger
+          assets</strong> — so Quantumwoof lives directly on the ledger rather than inside a
+          custom token contract prone to approval-drain exploits.
+        </p>
+        <p className="mt-2 text-sm leading-relaxed text-slate">
+          Longevity needs a foundation that doesn’t break.
         </p>
         <dl className="mt-3 divide-y divide-white/[0.06] border-y border-white/[0.06]">
           {snapshot.map((row) => (
@@ -161,7 +197,7 @@ export default function WhitePaperPage() {
       {/* Honesty note */}
       <footer className="relative px-5 py-4 sm:px-8">
         <p className="text-xs leading-relaxed text-slate-muted">
-          Quantumwoof is a community meme coin built for good times and big ideas — not
+          Quantumwoof is a community meme coin built for the woof gang and the long run — not
           financial advice or a promise of returns.
         </p>
       </footer>
