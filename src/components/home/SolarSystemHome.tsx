@@ -277,41 +277,85 @@ function PlanetArtwork({ id, size }: { id: PlanetId; size: number }) {
 
 function LeapingHoskySvg() {
   return (
-    <svg width="86" height="58" viewBox="0 0 120 80" fill="none" aria-hidden="true" className="drop-shadow-[0_6px_16px_rgba(62,207,255,0.45)]">
+    <svg
+      width="112"
+      height="74"
+      viewBox="0 0 150 100"
+      fill="none"
+      aria-hidden="true"
+      className="drop-shadow-[0_6px_16px_rgba(62,207,255,0.42)]"
+    >
       <defs>
         <linearGradient id="hosky-coat" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#1e293b" />
-          <stop offset="55%" stopColor="#0f172a" />
+          <stop offset="55%" stopColor="#0b1220" />
           <stop offset="100%" stopColor="#334155" />
         </linearGradient>
         <linearGradient id="hosky-light" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#ffffff" />
-          <stop offset="100%" stopColor="#cbd5e1" />
+          <stop offset="100%" stopColor="#d5deea" />
         </linearGradient>
       </defs>
-      <path d="M27 42 C10 38, 6 20, 18 15 C26 12, 31 20, 25 27" stroke="url(#hosky-coat)" strokeWidth="9" strokeLinecap="round" fill="none" />
-      <path d="M25 40 C12 36, 10 22, 19 18" stroke="url(#hosky-light)" strokeWidth="4" strokeLinecap="round" fill="none" />
-      <path d="M34 46 L14 64 L10 66" stroke="#475569" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M40 48 L22 68 L17 69" stroke="url(#hosky-light)" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <ellipse cx="56" cy="42" rx="26" ry="13" transform="rotate(-8 56 42)" fill="url(#hosky-coat)" />
-      <path d="M36 47 C48 56, 68 53, 81 43 C74 49, 55 56, 36 47 Z" fill="url(#hosky-light)" />
-      <ellipse cx="75" cy="40" rx="11" ry="9" transform="rotate(-14 75 40)" fill="url(#hosky-light)" />
-      <path d="M78 44 L98 54 L104 53" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M75 46 L94 60 L101 60" stroke="url(#hosky-light)" strokeWidth="6.8" strokeLinecap="round" strokeLinejoin="round" />
-      <ellipse cx="89" cy="28" rx="13" ry="11" fill="url(#hosky-coat)" />
-      <path d="M84 28 C86 22, 95 22, 100 28 C100 35, 92 38, 84 34 Z" fill="url(#hosky-light)" />
-      <ellipse cx="102" cy="31" rx="8" ry="5.2" fill="url(#hosky-light)" />
-      <circle cx="109" cy="30" r="2.2" fill="#0f172a" />
-      <path d="M101 34 Q105 36.5 108 33.5" stroke="#1e293b" strokeWidth="1.4" strokeLinecap="round" />
-      <path d="M80 21 L76 7 L88 17 Z" fill="url(#hosky-coat)" />
-      <path d="M81 19 L79 11 L85 17 Z" fill="#f1f5f9" fillOpacity="0.85" />
-      <path d="M90 18 L95 5 L99 20 Z" fill="url(#hosky-coat)" />
-      <path d="M92 17 L95 9 L97 18 Z" fill="#f1f5f9" fillOpacity="0.85" />
-      <circle cx="91" cy="27" r="2.3" fill="#3ecfff" />
-      <circle cx="91.4" cy="26.5" r="0.9" fill="#ffffff" />
-      <circle cx="98" cy="27.2" r="2.1" fill="#3ecfff" />
-      <circle cx="98.3" cy="26.7" r="0.8" fill="#ffffff" />
-      <path d="M44 51 Q60 55 76 47" stroke="#f5c542" strokeWidth="1.5" strokeOpacity="0.7" strokeLinecap="round" />
+
+      <g data-hosky="tail" style={{ transformOrigin: "42px 46px", transformBox: "view-box" }}>
+        <path
+          d="M44 48 C22 46, 12 24, 26 16 C38 8, 50 20, 40 32"
+          stroke="url(#hosky-coat)"
+          strokeWidth="13"
+          strokeLinecap="round"
+          fill="none"
+        />
+        <path
+          d="M42 46 C26 44, 18 28, 28 20"
+          stroke="url(#hosky-light)"
+          strokeWidth="5"
+          strokeLinecap="round"
+          fill="none"
+        />
+      </g>
+
+      <g data-hosky="hind-far" style={{ transformOrigin: "56px 52px", transformBox: "view-box" }}>
+        <path d="M56 50 C52 64, 48 74, 46 84" stroke="#475569" strokeWidth="9" strokeLinecap="round" fill="none" />
+        <ellipse cx="45" cy="86" rx="6" ry="3.2" fill="#cbd5e1" />
+      </g>
+      <g data-hosky="hind-near" style={{ transformOrigin: "64px 54px", transformBox: "view-box" }}>
+        <path d="M64 52 C60 66, 56 76, 54 86" stroke="url(#hosky-light)" strokeWidth="10" strokeLinecap="round" fill="none" />
+        <ellipse cx="53" cy="88" rx="6.4" ry="3.4" fill="#ffffff" />
+      </g>
+
+      <g data-hosky="body" style={{ transformOrigin: "76px 46px", transformBox: "view-box" }}>
+        <ellipse cx="74" cy="46" rx="34" ry="17" transform="rotate(-4 74 46)" fill="url(#hosky-coat)" />
+        <path d="M46 52 C62 66, 90 62, 104 48 C92 58, 66 66, 46 52 Z" fill="url(#hosky-light)" />
+        <ellipse cx="98" cy="44" rx="14" ry="12" transform="rotate(-10 98 44)" fill="url(#hosky-light)" />
+        <path d="M58 56 Q76 62 96 52" stroke="#f5c542" strokeWidth="1.7" strokeOpacity="0.7" strokeLinecap="round" />
+      </g>
+
+      <g data-hosky="front-far" style={{ transformOrigin: "96px 52px", transformBox: "view-box" }}>
+        <path d="M96 50 C102 64, 106 74, 110 84" stroke="#64748b" strokeWidth="8.5" strokeLinecap="round" fill="none" />
+        <ellipse cx="112" cy="86" rx="5.8" ry="3" fill="#e2e8f0" />
+      </g>
+      <g data-hosky="front-near" style={{ transformOrigin: "102px 54px", transformBox: "view-box" }}>
+        <path d="M102 52 C108 66, 112 76, 116 86" stroke="url(#hosky-light)" strokeWidth="9.2" strokeLinecap="round" fill="none" />
+        <ellipse cx="118" cy="88" rx="6.2" ry="3.2" fill="#ffffff" />
+      </g>
+
+      <g data-hosky="head" style={{ transformOrigin: "110px 38px", transformBox: "view-box" }}>
+        <ellipse cx="114" cy="32" rx="16" ry="13.5" fill="url(#hosky-coat)" />
+        <path d="M107 32 C110 23, 122 23, 128 32 C128 42, 117 46, 107 40 Z" fill="url(#hosky-light)" />
+        <ellipse cx="130" cy="36" rx="10" ry="6" fill="url(#hosky-light)" />
+        <ellipse cx="138" cy="35" rx="2.6" ry="2.1" fill="#0f172a" />
+        <path d="M129 39 Q134 42.5 138 38.5" stroke="#1e293b" strokeWidth="1.5" strokeLinecap="round" />
+        <g data-hosky="ears" style={{ transformOrigin: "114px 22px", transformBox: "view-box" }}>
+          <path d="M103 24 L97 4 L114 20 Z" fill="url(#hosky-coat)" />
+          <path d="M104 22 L100 10 L111 20 Z" fill="#f8fafc" fillOpacity="0.92" />
+          <path d="M116 21 L123 2 L129 23 Z" fill="url(#hosky-coat)" />
+          <path d="M118 20 L123 8 L126 21 Z" fill="#f8fafc" fillOpacity="0.92" />
+        </g>
+        <circle cx="116" cy="30" r="2.8" fill="#3ecfff" />
+        <circle cx="116.6" cy="29.3" r="1.05" fill="#ffffff" />
+        <circle cx="124.5" cy="30.5" r="2.6" fill="#3ecfff" />
+        <circle cx="125" cy="29.8" r="1" fill="#ffffff" />
+      </g>
     </svg>
   );
 }
@@ -384,7 +428,16 @@ export function SolarSystemHome() {
 
     const sparkles: Sparkle[] = [];
     let orbitTime = 0;
-    let jumpTime = 0;
+    let jumpClock = 0;
+    let hopIndex = 0;
+    let hopMode: "ground" | "flight" = "ground";
+    let hopPhaseTime = 0;
+    let flightDuration = 1.2;
+    let lockedFacing = 1;
+    let glowIdx = -1;
+    let glowLife = 0;
+    const limb = (name: string) =>
+      hoskyRef.current?.querySelector('[data-hosky="' + name + '"]') as SVGGElement | null;
     let speedFactor = 1;
     let lastTs = performance.now();
     let rafId = 0;
@@ -413,9 +466,6 @@ export function SolarSystemHome() {
       speedFactor += (targetSpeed - speedFactor) * Math.min(1, rawDt * 6);
 
       orbitTime += rawDt * speedFactor;
-      jumpTime +=
-        rawDt *
-        (prefersReduced ? 0 : Math.max(0.25, speedFactor));
 
       ctx.clearRect(0, 0, width, height);
 
@@ -454,26 +504,174 @@ export function SolarSystemHome() {
         return pos;
       });
 
-      const jumpDuration = 2.6;
-      const totalCycle = jumpTime / jumpDuration;
-      const fromIdx = ((Math.floor(totalCycle) % PLANETS.length) + PLANETS.length) % PLANETS.length;
-      const toIdx = (fromIdx + 1) % PLANETS.length;
-      const frac = totalCycle - Math.floor(totalCycle);
-      const ease =
-        frac < 0.5 ? 2 * frac * frac : 1 - Math.pow(-2 * frac + 2, 2) / 2;
+      const planetTop = (idx: number) => {
+        const pos = positions[idx];
+        const size = isMobile ? PLANETS[idx].sizeMobile : PLANETS[idx].sizeDesktop;
+        // The link is centered on planet + label, so the planet disc sits above that center.
+        const labelLift = isMobile ? 12 : 15;
+        return { x: pos.x, y: pos.y - labelLift - size * 0.42 };
+      };
 
-      const from = positions[fromIdx];
-      const to = positions[toIdx];
-      const arcLift = (isMobile ? 62 : 98) * Math.sin(Math.PI * frac);
-      const hx = from.x + (to.x - from.x) * ease;
-      const hy = from.y + (to.y - from.y) * ease - arcLift - (isMobile ? 22 : 30);
+      const burst = (x: number, y: number) => {
+        if (prefersReduced) return;
+        const n = 6;
+        for (let i = 0; i < n; i++) {
+          const ang = -Math.PI + (i / (n - 1)) * Math.PI + (Math.random() - 0.5) * 0.3;
+          const spd = 28 + Math.random() * 36;
+          sparkles.push({
+            x,
+            y,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - 10,
+            life: 0,
+            maxLife: 0.45 + Math.random() * 0.25,
+            size: 1.4 + Math.random() * 1.8,
+            color: i % 2 === 0 ? "#3ecfff" : "#f5c542",
+          });
+        }
+      };
 
-      const dx = to.x - from.x;
-      const facing = dx >= 0 ? 1 : -1;
-      const tilt = Math.cos(Math.PI * frac) * (isMobile ? -14 : -18) * facing;
+      const setLimb = (name: string, deg: number) => {
+        const node = limb(name);
+        if (node) node.style.transform = "rotate(" + deg.toFixed(1) + "deg)";
+      };
+
+      const GROUND = 0.4;
+      hopPhaseTime += prefersReduced ? 0 : rawDt * Math.max(0.35, speedFactor);
+      jumpClock += rawDt;
+
+      if (hopMode === "ground" && hopPhaseTime >= GROUND && !prefersReduced) {
+        const fromTop = planetTop(hopIndex);
+        const nextIdx = (hopIndex + 1) % PLANETS.length;
+        const toTop = planetTop(nextIdx);
+        const dist = Math.hypot(toTop.x - fromTop.x, toTop.y - fromTop.y);
+        flightDuration = Math.min(1.35, Math.max(1.05, 0.85 + dist / 900));
+        lockedFacing = toTop.x >= fromTop.x ? 1 : -1;
+        burst(fromTop.x, fromTop.y);
+        hopMode = "flight";
+        hopPhaseTime = 0;
+      }
+
+      let hx = 0;
+      let hy = 0;
+      let pitch = 0;
+      let squashX = 1;
+      let squashY = 1;
+      let hind = 6;
+      let front = -4;
+      let head = 0;
+      let ears = 0;
+      let tail = Math.sin(jumpClock * 9) * 10;
+      let bodyRot = 0;
+      const feetDrop = isMobile ? 26 : 34;
+
+      if (hopMode === "ground" || prefersReduced) {
+        const stand = planetTop(hopIndex);
+        const next = planetTop((hopIndex + 1) % PLANETS.length);
+        lockedFacing = next.x >= stand.x ? 1 : -1;
+        const g = Math.min(1, hopPhaseTime / GROUND);
+        hx = stand.x;
+        hy = stand.y - feetDrop;
+        // landing squash then recover, then crouch before launch
+        if (g < 0.28) {
+          const s = g / 0.28;
+          squashY = 0.82 + 0.18 * s;
+          squashX = 1.12 - 0.12 * s;
+        } else if (g > 0.62) {
+          const c = (g - 0.62) / 0.38;
+          squashY = 1 - 0.14 * c;
+          squashX = 1 + 0.08 * c;
+          hind = 6 + 26 * c;
+          front = -4 + 16 * c;
+          bodyRot = 6 * c;
+          head = -10 * c;
+        }
+        pitch = 0;
+        tail = Math.sin(jumpClock * 10) * 14;
+      } else {
+        const u = Math.min(1, hopPhaseTime / flightDuration);
+        const nextIdx = (hopIndex + 1) % PLANETS.length;
+        const target = planetTop(nextIdx);
+        const start = planetTop(hopIndex);
+        // launch point stays where we left; target is live
+        const x = start.x + (target.x - start.x) * u;
+        const dist = Math.hypot(target.x - start.x, target.y - start.y);
+        const arc = Math.min(isMobile ? 92 : 140, Math.max(isMobile ? 48 : 72, dist * 0.28));
+        // parabola: 4u(1-u) peaks at apex, slower vertical speed near top
+        const y = start.y + (target.y - start.y) * u - 4 * arc * u * (1 - u);
+        hx = x;
+        hy = y - feetDrop;
+
+        const dydu = target.y - start.y - 4 * arc * (1 - 2 * u);
+        const dxdu = target.x - start.x;
+        let tangent = (Math.atan2(dydu, Math.abs(dxdu) < 1 ? 1 : Math.abs(dxdu)) * 180) / Math.PI;
+        tangent = Math.max(-34, Math.min(30, tangent));
+        pitch = tangent;
+
+        if (u < 0.38) {
+          const a = u / 0.38;
+          hind = 28 - 70 * a;
+          front = 12 - 46 * a;
+          ears = 14 * a;
+          bodyRot = -8 * a;
+          head = -4;
+          tail = 16 + 8 * a;
+        } else if (u < 0.68) {
+          hind = -46;
+          front = -38;
+          ears = 12;
+          bodyRot = -6;
+          head = 0;
+          tail = 22;
+        } else {
+          const d = (u - 0.68) / 0.32;
+          hind = -46 + 62 * d;
+          front = -38 + 58 * d;
+          ears = 12 - 16 * d;
+          bodyRot = -6 + 8 * d;
+          head = 6 * d;
+          tail = 22 - 8 * d;
+        }
+
+        if (u >= 1) {
+          hopIndex = nextIdx;
+          hopMode = "ground";
+          hopPhaseTime = 0;
+          glowIdx = hopIndex;
+          glowLife = 0.45;
+          const land = planetTop(hopIndex);
+          burst(land.x, land.y);
+          squashY = 0.82;
+          squashX = 1.12;
+        }
+      }
+
+      if (glowLife > 0) {
+        glowLife -= rawDt;
+        const art = planetRefs.current[glowIdx]?.firstElementChild as HTMLElement | null;
+        if (art) {
+          const pulse = Math.max(0, glowLife / 0.45);
+          art.style.filter =
+            "drop-shadow(0 0 " + (12 + 22 * pulse).toFixed(1) + "px " + PLANETS[glowIdx].glow + ")";
+        }
+      }
+
+      setLimb("hind-far", hind - 4);
+      setLimb("hind-near", hind);
+      setLimb("front-far", front + 3);
+      setLimb("front-near", front);
+      setLimb("head", head);
+      setLimb("ears", ears);
+      setLimb("tail", tail);
+      setLimb("body", bodyRot);
+
+      const marginX = isMobile ? 42 : 62;
+      const marginY = isMobile ? 36 : 48;
+      hx = Math.min(width - marginX, Math.max(marginX, hx));
+      hy = Math.min(height - marginY, Math.max(marginY, hy));
 
       if (hoskyRef.current) {
-        const hoskyScale = isMobile ? 0.72 : 1;
+        const hoskyScale = isMobile ? 0.7 : 0.96;
         hoskyRef.current.style.transform =
           "translate3d(" +
           hx.toFixed(1) +
@@ -482,21 +680,26 @@ export function SolarSystemHome() {
           "px, 0) translate(-50%, -50%) scale(" +
           hoskyScale +
           ") scaleX(" +
-          facing +
+          lockedFacing +
           ") rotate(" +
-          (tilt * facing).toFixed(1) +
-          "deg)";
+          (pitch * lockedFacing).toFixed(1) +
+          "deg) scale(" +
+          squashX.toFixed(3) +
+          ", " +
+          squashY.toFixed(3) +
+          ")";
       }
 
-      if (!prefersReduced && Math.random() < 0.72) {
+      // faint trail only while airborne
+      if (!prefersReduced && hopMode === "flight" && Math.random() < 0.55) {
         sparkles.push({
-          x: hx - facing * (isMobile ? 16 : 24) + (Math.random() - 0.5) * 8,
-          y: hy + 6 + (Math.random() - 0.5) * 8,
-          vx: -facing * (12 + Math.random() * 16),
-          vy: 6 + Math.random() * 14,
+          x: hx - lockedFacing * (isMobile ? 14 : 22),
+          y: hy + 8,
+          vx: -lockedFacing * (10 + Math.random() * 12),
+          vy: 4 + Math.random() * 10,
           life: 0,
-          maxLife: 0.7 + Math.random() * 0.45,
-          size: 1.3 + Math.random() * 2.1,
+          maxLife: 0.55 + Math.random() * 0.3,
+          size: 1.2 + Math.random() * 1.6,
           color: Math.random() < 0.55 ? "#3ecfff" : "#f5c542",
         });
       }
