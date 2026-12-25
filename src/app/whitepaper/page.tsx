@@ -11,10 +11,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default function WhitePaperPage() {
   return (
-    <div className="mx-auto max-w-3xl space-y-6 py-2">
-      <header className="space-y-3">
+    <div className="mx-auto max-w-3xl space-y-3">
+      <header className="space-y-1.5">
         <p className="card-label text-lavender">Field manual · White Paper</p>
-        <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+        <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
           Quantumwoof Overview
         </h1>
         <p className="text-sm leading-relaxed text-slate sm:text-base">
@@ -24,9 +24,9 @@ export default function WhitePaperPage() {
         </p>
       </header>
 
-      <section className="bento-card space-y-3 p-5 sm:p-6">
+      <section className="bento-card space-y-2 p-4 sm:p-5">
         <p className="card-label text-gold">01 · Open Campus (Woof School)</p>
-        <h2 className="text-xl font-semibold text-white">
+        <h2 className="text-lg font-semibold text-white">
           {READY_TOPIC_COUNT} micro-lesson paths, zero gates
         </h2>
         <p className="text-sm leading-relaxed text-slate">
@@ -42,9 +42,9 @@ export default function WhitePaperPage() {
         </p>
       </section>
 
-      <section className="bento-card space-y-3 p-5 sm:p-6">
+      <section className="bento-card space-y-2 p-4 sm:p-5">
         <p className="card-label text-electric">02 · Recess Game</p>
-        <h2 className="text-xl font-semibold text-white">Hosky Star Form</h2>
+        <h2 className="text-lg font-semibold text-white">Hosky Star Form</h2>
         <p className="text-sm leading-relaxed text-slate">
           Hosky Star Form turns stellar evolution into a browser game: collect interstellar
           gas, compress clouds across the M · K · G · F · A · B · O spectral ladder, detonate
@@ -53,9 +53,9 @@ export default function WhitePaperPage() {
         </p>
       </section>
 
-      <section className="bento-card space-y-3 p-5 sm:p-6">
+      <section className="bento-card space-y-2 p-4 sm:p-5">
         <p className="card-label text-electric-dim">03 · Country-Honest Sky &amp; PWA</p>
-        <h2 className="text-xl font-semibold text-white">Global sky, lightweight web app</h2>
+        <h2 className="text-lg font-semibold text-white">Global sky, lightweight web app</h2>
         <p className="text-sm leading-relaxed text-slate">
           Quantumwoof&apos;s observatory asks for your country locally before personalizing
           tonight&apos;s visible stars, without baking one country into shared links. The site
@@ -64,7 +64,7 @@ export default function WhitePaperPage() {
         </p>
       </section>
 
-      <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm text-slate">
+      <section className="bento-card p-4 text-sm text-slate">
         <h2 className="text-base font-semibold text-white">Porch rules &amp; transparency</h2>
         <p className="mt-1.5 leading-relaxed">
           Everything on Quantumwoof is free and for curiosity. Browser progress,

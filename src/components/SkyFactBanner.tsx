@@ -38,7 +38,7 @@ export function SkyFactBanner() {
   }, []);
 
   return (
-    <div className="sky-fact-banner relative mb-5 overflow-hidden rounded-2xl border border-white/12 bg-gradient-to-b from-white/[0.07] to-white/[0.02] px-4 py-4 sm:px-5 sm:py-4">
+    <div className="sky-fact-banner relative overflow-hidden rounded-2xl border border-white/[0.08] bg-slate-950/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-md px-3.5 py-3 sm:px-4 sm:py-3">
       {/* Soft cloud blobs */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <span className="sky-cloud sky-cloud-a" />
@@ -49,9 +49,9 @@ export function SkyFactBanner() {
         <span className="sky-cloud-star" style={{ left: "92%", top: "55%", animationDelay: "1.4s" }} />
       </div>
 
-      <div className="relative flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+      <div className="relative flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
         <div className="min-w-0 flex-1">
-          <div className="mb-2 inline-flex items-center gap-2 rounded-full border border-electric/30 bg-electric/[0.08] px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-electric-dim">
+          <div className="mb-1.5 inline-flex items-center gap-2 rounded-full border border-electric/30 bg-electric/[0.08] px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-electric-dim">
             High sky · every 12h (UTC)
           </div>
           <p

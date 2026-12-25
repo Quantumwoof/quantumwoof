@@ -7,16 +7,16 @@ import Link from "next/link";
  */
 export function Header() {
   return (
-    <header className="mx-auto flex w-full max-w-6xl items-center px-4 py-3.5 sm:px-6 sm:py-5">
+    <header className="mx-auto flex w-full max-w-6xl items-center px-4 py-2 sm:px-6 sm:py-2.5">
       <Link
         href="/"
         aria-label="Back to Home"
-        className="group inline-flex shrink-0 items-center gap-2 rounded-full border border-white/12 bg-[#060d1f]/75 py-1.5 pl-2.5 pr-3.5 text-sm font-medium text-white backdrop-blur-md transition hover:border-electric/40 hover:bg-[#060d1f]/90"
+        className="group inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/12 bg-[#060d1f]/75 py-1 pl-2 pr-3 text-sm font-medium text-white backdrop-blur-md transition hover:border-electric/40 hover:bg-[#060d1f]/90"
       >
         <span aria-hidden className="text-base leading-none text-electric transition group-hover:-translate-x-0.5">
           ←
         </span>
-        <span className="relative h-8 w-8 overflow-hidden rounded-full ring-1 ring-white/20 transition group-hover:ring-electric/50">
+        <span className="relative h-7 w-7 overflow-hidden rounded-full ring-1 ring-white/20 transition group-hover:ring-electric/50">
           <Image
             src="/hosky-mark.png"
             alt=""

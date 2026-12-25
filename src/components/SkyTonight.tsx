@@ -31,7 +31,7 @@ export function SkyTonight() {
           />
         ))}
       </div>
-      <div className="relative space-y-4">
+      <div className="relative space-y-2.5">
         <div className="flex flex-wrap items-center gap-2">
           <p className="card-label mb-0 text-lavender">Tonight under your sky</p>
           <CountryPicker variant="chip" />
@@ -45,7 +45,7 @@ export function SkyTonight() {
             <p className="mt-1 text-sm text-slate">A quiet shortlist for your hemisphere…</p>
           </div>
         ) : needsPrompt || !hasCountry || !country ? (
-          <div className="space-y-3 rounded-xl border border-electric/25 bg-electric/[0.06] px-4 py-4">
+          <div className="space-y-2 border-t border-white/[0.08] pt-2.5">
             <h2 className="text-lg font-semibold text-white sm:text-xl">
               Where are you watching from?
             </h2>
@@ -80,11 +80,11 @@ export function SkyTonight() {
               </div>
             ) : null}
 
-            <ul className="space-y-2">
+            <ul>
               {shortlist.slice(0, 3).map((s) => (
                 <li
                   key={`tip-${s.id}`}
-                  className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.045] px-3 py-2.5"
+                  className="flex items-start gap-2.5 border-t border-white/[0.06] py-2 first:border-t-0 first:pt-0"
                 >
                   <span className="mt-0.5 text-lavender" aria-hidden>
                     ✧

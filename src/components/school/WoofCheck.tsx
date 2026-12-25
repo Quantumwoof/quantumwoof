@@ -97,7 +97,7 @@ export function WoofCheck({ topic, embedded = false, nextCourtyard = null }: Pro
 
   return (
     <section
-      className={`rounded-2xl border border-electric/25 bg-electric/[0.06] p-5 sm:p-6 ${
+      className={`rounded-2xl border border-electric/25 bg-electric/[0.06] p-4 sm:p-5 ${
         embedded ? "" : "mt-10"
       }`}
     >
@@ -115,7 +115,7 @@ export function WoofCheck({ topic, embedded = false, nextCourtyard = null }: Pro
         </p>
       ) : null}
 
-      <ol className="mt-5 space-y-5">
+      <ol className="mt-4 space-y-4">
         {check.questions.map((q, i) => {
           const pick = picks[q.id];
           const result = results?.[q.id];

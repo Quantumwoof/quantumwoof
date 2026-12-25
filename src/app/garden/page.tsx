@@ -15,8 +15,8 @@ export const metadata: Metadata = pageMetadata({
 
 export default function GardenPage() {
   return (
-    <div className="space-y-4 py-1">
-      <div className="pb-1">
+    <div className="space-y-3">
+      <div>
         <p className="card-label text-electric">Garden courtyard</p>
         <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
           Hosky&apos;s Porch &amp; Observatory

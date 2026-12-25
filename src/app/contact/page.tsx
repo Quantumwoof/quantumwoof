@@ -11,10 +11,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default function ContactPage() {
   return (
-    <div className="mx-auto max-w-2xl space-y-6 py-2">
-      <header className="space-y-2">
+    <div className="mx-auto max-w-2xl space-y-3">
+      <header className="space-y-1">
         <p className="card-label text-gold">Reach out</p>
-        <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+        <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
           Contacts
         </h1>
         <p className="text-sm leading-relaxed text-slate sm:text-base">
@@ -23,11 +23,9 @@ export default function ContactPage() {
         </p>
       </header>
 
-      <section className="bento-card p-5 sm:p-6">
+      <section className="bento-card p-4">
         <Socials />
-      </section>
-
-      <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm text-slate">
+        <div className="mt-3 border-t border-white/[0.08] pt-3 text-sm text-slate">
         <p className="font-medium text-white">Public repository &amp; profile</p>
         <p className="mt-1 leading-relaxed">
           Browse the open-source site code at{" "}
@@ -45,6 +43,7 @@ export default function ContactPage() {
           </a>
           .
         </p>
+        </div>
       </section>
     </div>
   );

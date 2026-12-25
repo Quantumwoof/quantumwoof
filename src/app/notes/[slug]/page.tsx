@@ -36,11 +36,11 @@ export default async function NotePage({ params }: Props) {
       >
         ← All notes
       </Link>
-      <p className="mt-6 font-mono text-xs text-slate-muted">{note.date}</p>
-      <h1 className="mt-2 text-3xl font-semibold tracking-tight text-white">
+      <p className="mt-3 font-mono text-xs text-slate-muted">{note.date}</p>
+      <h1 className="mt-1.5 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
         {note.title}
       </h1>
-      <div className="mt-3 flex flex-wrap gap-1.5">
+      <div className="mt-2 flex flex-wrap gap-1.5">
         {note.tags.map((t) => (
           <span
             key={t}
@@ -50,7 +50,7 @@ export default async function NotePage({ params }: Props) {
           </span>
         ))}
       </div>
-      <div className="prose-garden mt-8 space-y-4 text-[0.95rem]">
+      <div className="prose-garden mt-4 space-y-3 text-[0.95rem]">
         {note.body.map((para, i) => (
           <p key={i}>{para}</p>
         ))}

@@ -156,7 +156,7 @@ export function ConstellationCampus({
   return (
     <section
       aria-label="Woof School Constellation Path"
-      className="relative overflow-hidden rounded-3xl border border-white/12 bg-[#03091a] p-4 shadow-[0_24px_70px_rgba(0,0,0,0.6)] sm:p-7"
+      className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-slate-950/55 p-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-md sm:p-5"
     >
       {/* Nebula wash */}
       <div
@@ -169,12 +169,12 @@ export function ConstellationCampus({
       />
 
       {/* Top row: Eyebrow + Heading + Wooftag Progress Pill */}
-      <div className="relative z-10 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+      <div className="relative z-10 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div className="space-y-1.5">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
             Woof School
           </p>
-          <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+          <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
             Open campus
           </h1>
           <p className="max-w-xl text-sm leading-relaxed text-slate">
@@ -186,7 +186,7 @@ export function ConstellationCampus({
         </div>
 
         {/* Sleek glass Wooftag progress pill */}
-        <div className="w-full shrink-0 rounded-2xl border border-white/15 bg-[#071127]/85 px-4 py-3 backdrop-blur-md sm:w-64">
+        <div className="w-full shrink-0 rounded-full border border-white/[0.1] bg-slate-950/40 px-3.5 py-2 backdrop-blur-md sm:w-64 sm:rounded-2xl">
           <div className="flex items-center justify-between gap-3 text-xs">
             <span className="font-semibold tracking-wide text-white">Wooftag</span>
             <span className="font-mono text-slate">
@@ -207,7 +207,7 @@ export function ConstellationCampus({
       </div>
 
       {/* Desktop interactive constellation SVG (hidden on small phones) */}
-      <div className="relative z-10 mt-5 hidden sm:block">
+      <div className="relative z-10 mt-3 hidden sm:block">
         <svg
           viewBox="0 0 1000 410"
           className="h-auto w-full select-none overflow-visible"
@@ -362,7 +362,7 @@ export function ConstellationCampus({
       </div>
 
       {/* Mobile vertical DNA double-helix constellation (shown on small phones) */}
-      <div className="relative z-10 mt-4 sm:hidden">
+      <div className="relative z-10 mt-2.5 sm:hidden">
         <svg
           viewBox="0 0 360 610"
           className="mx-auto h-auto w-full max-w-[360px] select-none overflow-visible"
@@ -476,7 +476,7 @@ export function ConstellationCampus({
 
       {/* Floating glass preview card for the focused/selected star */}
       {activeTopic ? (
-        <div className="relative z-10 mt-5 grid gap-4 rounded-2xl border border-white/15 bg-[#08142b]/90 p-4 backdrop-blur-md sm:grid-cols-[200px_1fr] sm:items-center sm:p-5">
+        <div className="relative z-10 mt-3 grid gap-3 rounded-2xl border border-white/[0.08] bg-slate-950/45 p-3.5 backdrop-blur-md sm:grid-cols-[200px_1fr] sm:items-center sm:p-4">
           {activeTopic.previewImage ? (
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-white/10 bg-[#0a1224] sm:aspect-[4/3]">
               <Image
