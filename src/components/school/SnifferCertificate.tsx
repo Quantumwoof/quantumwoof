@@ -51,10 +51,10 @@ export function SnifferCertificate() {
   return (
     <section
       id="certificate"
-      className="bento-card relative overflow-hidden p-6 sm:p-8"
+      className="bento-card relative overflow-hidden border-gold/35 p-6 shadow-[0_0_40px_rgba(62,207,255,0.14)] sm:p-8"
     >
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-lavender/15 via-transparent to-electric/10"
+        className="holo-sheen pointer-events-none absolute inset-0 opacity-75"
         aria-hidden
       />
       <p className="card-label relative mb-2">Certificate sticker</p>
