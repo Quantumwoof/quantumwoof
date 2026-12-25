@@ -9,6 +9,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const snapshot = [
+  { label: "Created", value: "August 31" },
   { label: "Network", value: "Cardano" },
   { label: "Trading status", value: "Created — not live for trading yet" },
   { label: "Total supply", value: "~100 quadrillion Quantumwoof" },
@@ -59,9 +60,11 @@ export default function WhitePaperPage() {
         </h2>
         <p className="text-sm leading-relaxed text-slate">
           Quantumwoof wants to bring back those good times the right way — building a real
-          community and something memorable with Hosky first, before chasing charts. The coin
-          has been created on Cardano, and it has not been put online for trading yet,
-          because the community and the vision come first.
+          community and something memorable with Hosky first, before chasing charts. It was
+          created on August 31, the same month Shiba Inu was born in 2020, carrying forward
+          the community spirit that started with Dogecoin in December 2013. The coin lives on
+          Cardano, and it has not been put online for trading yet, because the community and
+          the vision come first.
         </p>
       </section>
 
