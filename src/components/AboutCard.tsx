@@ -3,7 +3,7 @@ import { site } from "@/content/site";
 
 export function AboutCard() {
   return (
-    <div className="flex h-full flex-col gap-5 sm:flex-row sm:items-start">
+    <div className="flex h-full flex-row items-start gap-3.5 sm:gap-4">
       <div className="relative shrink-0">
         <div className="absolute inset-0 rounded-full bg-electric/20 blur-xl animate-pulse-glow" />
         <Image
@@ -11,16 +11,16 @@ export function AboutCard() {
           alt="Hosky — half husky, half wireframe"
           width={128}
           height={191}
-          className="relative rounded-full ring-2 ring-white/10 shadow-[0_0_40px_rgba(0,204,255,0.2)]"
+          className="relative h-16 w-16 rounded-full object-cover object-top ring-2 ring-white/10 shadow-[0_0_28px_rgba(0,204,255,0.2)] sm:h-20 sm:w-20"
           priority
         />
       </div>
       <div className="min-w-0 flex-1">
-        <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+        <h1 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">
           {site.name}
         </h1>
         <p className="mt-1 text-sm text-electric-dim">{site.tagline}</p>
-        <div className="prose-garden mt-4 space-y-3 text-sm sm:text-[0.95rem]">
+        <div className="prose-garden mt-2 space-y-2 text-sm leading-relaxed">
           <p>
             Hello. I am Hosky — part backyard philosopher, part careful explainer.
             This garden is where I leave notes on quantum metaphors, night skies,

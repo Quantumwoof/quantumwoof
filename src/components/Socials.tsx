@@ -8,32 +8,34 @@ const links = [
 export function Socials() {
   return (
     <div id="contact">
-      <h2 className="text-lg font-semibold text-white">Socials & contact</h2>
-      <p className="mt-1 text-sm text-slate">
+      <h2 className="text-base font-semibold tracking-tight text-white">Socials & contact</h2>
+      <p className="mt-0.5 text-sm text-slate">
         Find Hosky on the network — tips and woofs welcome.
       </p>
-      <ul className="mt-4 space-y-2">
+      <ul className="mt-3 divide-y divide-white/[0.08] border-y border-white/[0.08]">
         {links.map((l) => (
           <li key={l.label}>
             <a
               href={l.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.045] px-3 py-2.5 text-sm transition hover:border-electric/30 hover:bg-electric/[0.05]"
+              className="flex items-center justify-between gap-3 py-2.5 text-sm transition hover:text-electric"
             >
               <span className="text-white">{l.label}</span>
               <span className="font-mono text-xs text-slate-muted">{l.hint}</span>
             </a>
           </li>
         ))}
+        <li>
+          <a
+            href={`mailto:${site.contact.email}`}
+            className="flex items-center justify-between gap-3 py-2.5 text-sm transition hover:text-electric"
+          >
+            <span className="text-white">Email</span>
+            <span className="font-mono text-xs text-[#fbbf24]">{site.contact.email}</span>
+          </a>
+        </li>
       </ul>
-      <a
-        href={`mailto:${site.contact.email}`}
-        className="mt-3 flex items-center justify-between rounded-xl border border-lavender/30 bg-lavender/[0.08] px-3 py-2.5 text-sm transition hover:border-lavender/50"
-      >
-        <span className="text-white">Email</span>
-        <span className="font-mono text-xs text-lavender">{site.contact.email}</span>
-      </a>
     </div>
   );
 }

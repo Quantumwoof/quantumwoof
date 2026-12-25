@@ -33,11 +33,11 @@ export default async function SchoolTopicPage({ params }: Props) {
 
   if (topic.status === "later") {
     return (
-      <div className="mx-auto max-w-2xl space-y-6 py-2">
+      <div className="mx-auto max-w-2xl space-y-3">
         <Link href="/school" className="inline-flex min-h-6 items-center text-sm text-electric hover:text-white">
           ← Campus map
         </Link>
-        <div className="bento-card p-6 sm:p-8">
+        <div className="bento-card p-4 sm:p-5">
           <p className="card-label mb-2">Sniff later</p>
           <p className="text-3xl" aria-hidden>
             {topic.emoji}
@@ -60,7 +60,7 @@ export default async function SchoolTopicPage({ params }: Props) {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6 py-2">
+    <div className="mx-auto max-w-3xl space-y-3">
       <MarkVisited slug={topic.slug} />
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Link href="/school" className="inline-flex min-h-6 items-center text-sm text-electric hover:text-white">
@@ -69,11 +69,11 @@ export default async function SchoolTopicPage({ params }: Props) {
         <TopicStamp slug={topic.slug} />
       </div>
 
-      <header className="space-y-2">
+      <header className="space-y-1.5">
         <p className="card-label">
           {topic.emoji} Courtyard · {topic.lessons.length} micro-lessons · slide path
         </p>
-        <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+        <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
           {topic.title}
         </h1>
         <p className="max-w-2xl text-sm leading-relaxed text-slate sm:text-base">{topic.blurb}</p>
@@ -81,7 +81,7 @@ export default async function SchoolTopicPage({ params }: Props) {
 
       <TopicSlides topic={topic} />
 
-      <div className="flex flex-wrap gap-3 pb-4 text-sm">
+      <div className="flex flex-wrap gap-3 pb-1 text-sm">
         <Link href="/school" className="inline-flex min-h-6 items-center text-electric hover:text-white">
           ← All courtyards
         </Link>

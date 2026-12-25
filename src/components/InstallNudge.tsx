@@ -56,7 +56,7 @@ export function InstallNudge() {
 
   return (
     <aside
-      className="rounded-2xl border border-lavender/35 bg-lavender/[0.07] p-4 sm:p-5"
+      className="rounded-2xl border border-white/[0.08] bg-slate-950/55 p-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-md sm:p-4"
       aria-label="Add to Home Screen tip"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">

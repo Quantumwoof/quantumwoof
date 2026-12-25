@@ -34,7 +34,7 @@ export default function SchoolCampusPage() {
   }));
 
   return (
-    <div className="space-y-6 py-2">
+    <div className="space-y-4">
       <ConstellationCampus topics={constellationTopics} />
 
       {/* Certificate & Wooftag auto-mint (preserves #certificate + WooftagMint) */}

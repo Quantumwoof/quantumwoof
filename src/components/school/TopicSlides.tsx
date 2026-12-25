@@ -64,7 +64,7 @@ export function TopicSlides({ topic }: Props) {
   }
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="font-mono text-[0.65rem] uppercase tracking-wider text-slate-muted">
           {progressLabel}
@@ -116,7 +116,7 @@ export function TopicSlides({ topic }: Props) {
               />
             </div>
           ) : null}
-          <div className="space-y-3 p-5 sm:p-6">
+          <div className="space-y-2.5 p-4 sm:p-5">
             <p className="font-mono text-[0.65rem] uppercase tracking-wider text-slate-muted">
               Micro-lesson {step + 1}
             </p>
