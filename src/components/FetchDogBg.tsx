@@ -1,5 +1,5 @@
 /**
- * Decorative background: husky silhouette fetching a stick on a soft loop.
+ * Decorative background: Hosky silhouette fetching a stick on a soft loop.
  * Non-interactive, low-opacity, respects prefers-reduced-motion.
  */
 export function FetchDogBg() {
@@ -41,7 +41,7 @@ export function FetchDogBg() {
             <circle cx="20" cy="0" r="1.2" fill="var(--lavender-soft)" opacity="0.6" />
           </g>
 
-          {/* Husky-ish silhouette */}
+          {/* Hosky-ish silhouette */}
           <g className="fetch-dog">
             {/* Tail */}
             <path
@@ -72,7 +72,7 @@ export function FetchDogBg() {
             />
             {/* Neck + head */}
             <ellipse cx="54" cy="30" rx="11" ry="9" fill="currentColor" />
-            {/* Ears (pointy husky) */}
+            {/* Ears (pointy Hosky) */}
             <path d="M46 24 L44 12 L52 22 Z" fill="currentColor" />
             <path d="M58 22 L64 10 L66 24 Z" fill="currentColor" />
             {/* Snout */}
@@ -82,7 +82,7 @@ export function FetchDogBg() {
             <circle cx="61" cy="28" r="1.8" fill="var(--electric)" className="fetch-eye" />
             {/* Nose tip */}
             <circle cx="70" cy="32" r="1.4" fill="var(--lavender)" opacity="0.9" />
-            {/* Soft belly stripe (husky marking) */}
+            {/* Soft belly stripe (Hosky marking) */}
             <ellipse cx="34" cy="42" rx="12" ry="5" fill="var(--electric)" opacity="0.12" />
           </g>
 

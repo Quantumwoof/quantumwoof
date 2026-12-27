@@ -665,7 +665,14 @@ export function SolarSystemHome() {
       setLimb("tail", tail);
       setLimb("body", bodyRot);
 
-      const marginX = isMobile ? 42 : 62;
+      // Keep the full mobile sprite, including rotation and landing squash, inside the stage.
+      const pitchRad = (Math.abs(pitch) * Math.PI) / 180;
+      const mobileHalfWidth =
+        56 * 0.7 * squashX * Math.cos(pitchRad) +
+        37 * 0.7 * squashY * Math.sin(pitchRad);
+      const marginX = isMobile
+        ? Math.min(width / 2, Math.max(42, mobileHalfWidth + 8))
+        : 62;
       const marginY = isMobile ? 36 : 48;
       hx = Math.min(width - marginX, Math.max(marginX, hx));
       hy = Math.min(height - marginY, Math.max(marginY, hy));

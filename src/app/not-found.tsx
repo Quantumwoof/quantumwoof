@@ -23,7 +23,7 @@ export default function NotFound() {
           Back to Home
         </Link>
       </div>
-      <p className="mt-10 font-mono text-xs text-slate-muted">404 · QuantumWoof garden</p>
+      <p className="mt-10 font-mono text-xs text-slate-muted">404 · Quantumwoof garden</p>
     </div>
   );
 }

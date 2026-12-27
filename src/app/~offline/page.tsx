@@ -32,7 +32,7 @@ export default function OfflinePage() {
           Back to Home
         </a>
       </div>
-      <p className="mt-10 font-mono text-xs text-slate-muted">offline · QuantumWoof garden</p>
+      <p className="mt-10 font-mono text-xs text-slate-muted">offline · Quantumwoof garden</p>
     </div>
   );
 }

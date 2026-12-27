@@ -109,7 +109,7 @@ export function SnifferCertificate() {
           </div>
 
           <p className="mt-4 font-mono text-xs text-slate-muted">
-            Hosky · QuantumWoof · open campus · not a boring diploma
+            Hosky · Quantumwoof · open campus · not a boring diploma
           </p>
 
           <CertShareCard
