@@ -977,30 +977,32 @@ export function HoskyStarForm() {
         />
 
         {phase === "intro" && (
-          <div className="absolute inset-0 flex flex-col gap-3 overflow-y-auto bg-navy/85 p-4 backdrop-blur-sm">
-            <div>
-              <p className="card-label text-lavender">New game</p>
-              <h2 className="text-2xl font-semibold text-white">Hosky Star Form</h2>
-              <p className="mt-1 text-sm text-slate">
-                Collapse smoky gas clouds into stars and ride the boost as far as you can. Bigger stars launch you faster and leave stronger remnants — but the other stars will not make way.
-              </p>
+          <div className="absolute inset-0 z-10 flex flex-col overflow-hidden bg-navy/95 backdrop-blur-sm">
+            <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto p-4 [&>*]:shrink-0">
+              <div>
+                <p className="card-label text-lavender">New game</p>
+                <h2 className="text-2xl font-semibold text-white">Hosky Star Form</h2>
+                <p className="mt-1 text-sm text-slate">
+                  Collapse smoky gas clouds into stars and ride the boost as far as you can. Bigger stars launch you faster and leave stronger remnants — but the other stars will not make way.
+                </p>
+              </div>
+              <ul className="space-y-1.5 text-sm text-slate">
+                <li>You cruise through the Milky Way and <span className="text-electric">distance</span> is your score. It rolls up from light-seconds to light-years (a <em>game scale</em>, not real physics).</li>
+                <li><span className="text-electric">Drag</span> to steer your gas cloud and swallow the smoke wisps. Gas is always safe. <span className="text-electric">Tap your cloud</span> to switch COMPRESS on or off (a ring shows it&rsquo;s on), or <span className="text-electric">hold</span> COMPRESS (or tap to toggle) to pack mass in — a loose cloud slowly leaks it, and a bigger cloud needs more gas to grow.</li>
+                <li><span className="text-gold">DETONATE</span> to make a star: it gives a <span className="text-gold">speed boost</span> that fades over a few seconds — bigger stars boost far more — and leaves a remnant that <span className="text-gold">hunts hazards</span> for you. Remnants roam the arena and get stronger up the ladder — K, G, F, A, then B and O: B&rsquo;s neutron star drifts toward crowds, pulls hazards in and cuts them down with its beams; O&rsquo;s black hole pulls hardest, swallows what reaches it and fires jets at distant hazards. A&rsquo;s white dwarf clears a ring first, then hunts. None of them ever touch you or your gas, and each wears a name tag while it lasts. Your star type never drops back once reached &mdash; releasing COMPRESS or taking a hit won&rsquo;t downgrade it.</li>
+                <li><span className="text-sky-200">SAVE STAR</span> keeps your current star ({BANK.minType} or bigger) for later instead of detonating it (your cloud starts again from M). Up to {BANK.slots} saved stars wait in the slots above the buttons — tap one to detonate it right there, remnant and all, any time you need a boost or a guard. Saved stars detonate at chain ×1. Reaching <span className="font-mono">O</span> pauses the game and asks: save it or detonate it (it detonates by itself after {BANK.oChoiceSec}s).</li>
+                <li>Chain detonations within {COMBO_WINDOW_SEC}s to scale the boost up to ×{COMBO_STEPS[COMBO_STEPS.length - 1]}. Small stars (M, K, G) also grant a short shield.</li>
+                <li><span className="text-rose-300">Red-ringed</span> stars, their planets, rogue stars and runaway stars cost a Hosky paw 🐾 (you blink and are safe for a few seconds after). You start with {START_LIVES}; lose them all and the run ends. Detonating a <span className="text-gold">B or O star</span> wins one paw back, up to {MAX_LIVES}.</li>
+              </ul>
+              <TopBoard top={top} available={boardOk} />
+              <p className="hidden text-[0.7rem] text-slate-muted sm:block">Desktop: mouse moves, click-hold compresses · arrows/WASD · Space compress · Enter detonate · Q save star · 1/2 use a saved star · P pause.</p>
             </div>
-            <ul className="space-y-1.5 text-sm text-slate">
-              <li>You cruise through the Milky Way and <span className="text-electric">distance</span> is your score. It rolls up from light-seconds to light-years (a <em>game scale</em>, not real physics).</li>
-              <li><span className="text-electric">Drag</span> to steer your gas cloud and swallow the smoke wisps. Gas is always safe. <span className="text-electric">Tap your cloud</span> to switch COMPRESS on or off (a ring shows it&rsquo;s on), or <span className="text-electric">hold</span> COMPRESS (or tap to toggle) to pack mass in — a loose cloud slowly leaks it, and a bigger cloud needs more gas to grow.</li>
-              <li><span className="text-gold">DETONATE</span> to make a star: it gives a <span className="text-gold">speed boost</span> that fades over a few seconds — bigger stars boost far more — and leaves a remnant that <span className="text-gold">hunts hazards</span> for you. Remnants roam the arena and get stronger up the ladder — K, G, F, A, then B and O: B&rsquo;s neutron star drifts toward crowds, pulls hazards in and cuts them down with its beams; O&rsquo;s black hole pulls hardest, swallows what reaches it and fires jets at distant hazards. A&rsquo;s white dwarf clears a ring first, then hunts. None of them ever touch you or your gas, and each wears a name tag while it lasts. Your star type never drops back once reached &mdash; releasing COMPRESS or taking a hit won&rsquo;t downgrade it.</li>
-              <li><span className="text-sky-200">SAVE STAR</span> keeps your current star ({BANK.minType} or bigger) for later instead of detonating it (your cloud starts again from M). Up to {BANK.slots} saved stars wait in the slots above the buttons — tap one to detonate it right there, remnant and all, any time you need a boost or a guard. Saved stars detonate at chain ×1. Reaching <span className="font-mono">O</span> pauses the game and asks: save it or detonate it (it detonates by itself after {BANK.oChoiceSec}s).</li>
-              <li>Chain detonations within {COMBO_WINDOW_SEC}s to scale the boost up to ×{COMBO_STEPS[COMBO_STEPS.length - 1]}. Small stars (M, K, G) also grant a short shield.</li>
-              <li><span className="text-rose-300">Red-ringed</span> stars, their planets, rogue stars and runaway stars cost a Hosky paw 🐾 (you blink and are safe for a few seconds after). You start with {START_LIVES}; lose them all and the run ends. Detonating a <span className="text-gold">B or O star</span> wins one paw back, up to {MAX_LIVES}.</li>
-            </ul>
-            <TopBoard top={top} available={boardOk} />
-            <div className="sticky bottom-0 -mx-4 -mb-4 mt-auto flex items-center justify-between gap-3 bg-navy px-4 py-3">
+            <div className="flex shrink-0 items-center justify-between gap-3 border-t border-white/10 bg-navy px-4 py-3">
               <p className="text-xs text-slate-muted">Your best distance: <span className="whitespace-nowrap font-mono text-white" data-testid="sf-best">{best > 0 ? formatDistance(best).text : "none yet"}</span></p>
               <button type="button" onClick={start} data-testid="sf-start" className="rounded-full bg-electric px-6 py-2.5 text-sm font-semibold text-navy transition hover:bg-white">
                 Start
               </button>
             </div>
-            <p className="hidden text-[0.7rem] text-slate-muted sm:block">Desktop: mouse moves, click-hold compresses · arrows/WASD · Space compress · Enter detonate · Q save star · 1/2 use a saved star · P pause.</p>
           </div>
         )}
 

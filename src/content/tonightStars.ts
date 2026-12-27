@@ -80,7 +80,7 @@ const NORTH: Record<SeasonBand, TonightEntry[]> = {
     },
     {
       name: "Deneb",
-      tip: "Distant swan’s tail. Light left long before huskies existed.",
+      tip: "Distant swan’s tail. Light left long before Hosky existed.",
       kind: "star",
     },
     {

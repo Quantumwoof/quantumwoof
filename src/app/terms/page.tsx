@@ -3,9 +3,9 @@ import Link from "next/link";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Terms · QuantumWoof",
+  title: "Terms · Quantumwoof",
   description:
-    "House rules for QuantumWoof: free and for fun, Wooftags have no cash value, keep leaderboard names decent.",
+    "House rules for Quantumwoof: free and for fun, Wooftags have no cash value, keep leaderboard names decent.",
   path: "/terms",
 });
 
@@ -18,7 +18,7 @@ export default function TermsPage() {
         <p className="card-label">Trust · house rules</p>
         <h1 className="text-3xl font-semibold tracking-tight text-white">Terms</h1>
         <p className="text-sm leading-relaxed text-slate sm:text-base">
-          Short version: QuantumWoof is a free place to learn about the sky and play with
+          Short version: Quantumwoof is a free place to learn about the sky and play with
           Hosky. Be kind, have fun, and don&apos;t treat anything here as money.
         </p>
         <p className="text-xs text-slate-muted">Last updated 24 Nov 2026</p>

@@ -44,9 +44,9 @@ describe("SEO routes", () => {
     const m = pageMetadata({ title: "Woof School · Hosky", description: "d", path: "/school" });
     const og = m.openGraph as { images: { alt: string }[] };
     expect(og.images[0].alt).toContain("Woof School");
-    const home = pageMetadata({ title: "Hosky · QuantumWoof", description: "d", path: "/" });
-    expect((home.openGraph as { images: { alt: string }[] }).images[0].alt).toBe("Hosky · QuantumWoof");
-    expect(notFoundMetadata.title).toBe("Lost in space · QuantumWoof");
+    const home = pageMetadata({ title: "Hosky · Quantumwoof", description: "d", path: "/" });
+    expect((home.openGraph as { images: { alt: string }[] }).images[0].alt).toBe("Hosky · Quantumwoof");
+    expect(notFoundMetadata.title).toBe("Lost in space · Quantumwoof");
     // noindex comes from Next's not-found handling; we must not add a second tag.
     expect(notFoundMetadata.robots).toBeUndefined();
   });

@@ -1,8 +1,8 @@
 export const site = {
   name: "Hosky",
-  title: "Hosky · QuantumWoof",
+  title: "Hosky · Quantumwoof",
   description:
-    "A personal digital garden — notes, sky-watching, and small lessons from Hosky, a chill professor husky.",
+    "A personal digital garden — notes, sky-watching, and small lessons from Hosky, our chill astronomy professor.",
   tagline: "Curious by nature. Precise by habit.",
   socials: {
     x: "https://x.com/qtmwoof",
@@ -16,7 +16,7 @@ export const site = {
 };
 
 export const funFacts = [
-  "Huskies can recall a surprising number of cues — and they will test whether you meant them.",
+  "Hosky can recall a surprising number of cues — and will test whether you meant them.",
   "Electric-blue eyes are a genetic flourish, not a mood ring. (Still dramatic, though.)",
   "A 'quantum' walk is just a walk where every squirrel is a possible path.",
   "Planck's constant is tiny; backyard curiosity does not have to be.",

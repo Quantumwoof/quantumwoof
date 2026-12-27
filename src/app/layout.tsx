@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/og-x.jpg",
         width: 1200,
         height: 630,
-        alt: "Hosky · QuantumWoof",
+        alt: "Hosky · Quantumwoof",
         type: "image/jpeg",
       },
     ],

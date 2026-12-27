@@ -8,7 +8,7 @@ export function AboutCard() {
         <div className="absolute inset-0 rounded-full bg-electric/20 blur-xl animate-pulse-glow" />
         <Image
           src="/hosky-mark.png"
-          alt="Hosky — half husky, half wireframe"
+          alt="Hosky — half cosmic dog, half wireframe"
           width={128}
           height={191}
           className="relative h-16 w-16 rounded-full object-cover object-top ring-2 ring-white/10 shadow-[0_0_28px_rgba(0,204,255,0.2)] sm:h-20 sm:w-20"

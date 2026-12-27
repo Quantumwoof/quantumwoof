@@ -3,9 +3,9 @@ import Link from "next/link";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Privacy · QuantumWoof",
+  title: "Privacy · Quantumwoof",
   description:
-    "How QuantumWoof handles Wooftag minting, optional X sign-in, and learning data.",
+    "How Quantumwoof handles Wooftag minting, optional X sign-in, and learning data.",
   path: "/privacy",
 });
 

@@ -8,7 +8,7 @@ export const OG_IMAGE = {
   url: "/og-x.jpg",
   width: 1200,
   height: 630,
-  alt: "Hosky · QuantumWoof",
+  alt: "Hosky · Quantumwoof",
   type: "image/jpeg",
 } as const;
 
@@ -58,21 +58,21 @@ export function pageMetadata({
 }
 
 export const notFoundMetadata: Metadata = {
-  title: "Lost in space · QuantumWoof",
+  title: "Lost in space · Quantumwoof",
   description: "This trail went quiet — pick a lit path back to the garden.",
   // No `robots` here: Next injects `<meta name="robots" content="noindex">` itself
   // for not-found pages (and a second tag would be a duplicate).
   openGraph: {
-    title: "Lost in space · QuantumWoof",
+    title: "Lost in space · Quantumwoof",
     description: "This trail went quiet — pick a lit path back to the garden.",
-    images: [{ ...OG_IMAGE, alt: ogAlt("Lost in space · QuantumWoof") }],
+    images: [{ ...OG_IMAGE, alt: ogAlt("Lost in space · Quantumwoof") }],
   },
   twitter: {
     card: "summary_large_image",
     site: site.socials.handle,
     creator: site.socials.handle,
-    title: "Lost in space · QuantumWoof",
-    images: [{ url: OG_IMAGE.url, alt: ogAlt("Lost in space · QuantumWoof") }],
+    title: "Lost in space · Quantumwoof",
+    images: [{ url: OG_IMAGE.url, alt: ogAlt("Lost in space · Quantumwoof") }],
   },
 };
 
